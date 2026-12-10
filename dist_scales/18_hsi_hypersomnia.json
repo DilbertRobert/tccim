@@ -1,0 +1,267 @@
+{
+  "scale_id": "18_hsi_hypersomnia",
+  "source_pages": [
+    28
+  ],
+  "title_key": "18_hsi__title",
+  "title": "Hypersomnia Severity Index (HSI)",
+  "scoring": {
+    "type": "sum",
+    "min": 0,
+    "max": 36
+  },
+  "items": [
+    {
+      "id": "hsi_1a",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q1a",
+      "label": "1. Pour les questions à venir, au sujet de votre SOMMEIL AU COURS DU MOIS PRÉCÉDENT, dans quelle mesure pensez-vous que vous avez : — a. Trop dormi la nuit :",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_1b",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q1b",
+      "label": "b. Eu des difficultés à vous réveiller le matin ou de siestes :",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_1c",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q1c",
+      "label": "c. Dormi durant la journée :",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_1d",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q1d",
+      "label": "d. Vous êtes senti somnolent durant la journée :",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_2",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q2",
+      "label": "2. Dans quelle mesure êtes-vous INSATISFAIT de votre rythme de sommeil actuel ?",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_3",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q3",
+      "label": "3. Dans quelle mesure considérez-vous que votre problème de sommeil INTERFÈRE avec votre fonctionnement quotidien (par exemple, fatigue diurne, capacité à fonctionner au travail / aux tâches quotidiennes, concentration, mémoire, humeur, etc.)?",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_4",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q4",
+      "label": "4. Dans quelle mesure pensez-vous que votre problème de sommeil est REMARQUABLE pour les autres en termes d'altération de votre qualité de vie?",
+      "scale_keys": [
+        "18_hsi__q4_o0",
+        "18_hsi__q4_o1",
+        "18_hsi__q4_o2",
+        "18_hsi__q4_o3",
+        "18_hsi__q4_o4"
+      ],
+      "scales": [
+        "Pas du tout remarquable",
+        "A peine",
+        "Moyennement",
+        "Très",
+        "Extrêmement remarquable"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_5",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q5",
+      "label": "5. Dans quelle mesure êtes-vous senti PRÉOCCUPÉ/INQUIET par vos problèmes de sommeil actuels ?",
+      "scale_keys": [
+        "18_hsi__o0",
+        "18_hsi__o1",
+        "18_hsi__o2",
+        "18_hsi__o3",
+        "18_hsi__o4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Beaucoup",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hsi_6",
+      "page": 28,
+      "type": "radio",
+      "label_key": "18_hsi__q6",
+      "label": "6. Avez-vous déjà eu des « attaques de sommeil », définies comme un sommeil involontaire dans des situations inappropriées ?",
+      "scale_keys": [
+        "18_hsi__q6_o0",
+        "18_hsi__q6_o1",
+        "18_hsi__q6_o2",
+        "18_hsi__q6_o3",
+        "18_hsi__q6_o4"
+      ],
+      "scales": [
+        "Aucune",
+        "1",
+        "Parfois",
+        "3",
+        "Tout le temps"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

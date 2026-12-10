@@ -1,0 +1,177 @@
+{
+  "scale_id": "07_mctq",
+  "source_pages": [
+    11
+  ],
+  "title_key": "07_mctq__title",
+  "title": "Questionnaire de Chronotype de Munich (MCTQ)",
+  "items": [
+    {
+      "id": "mctq_w_bed",
+      "page": 11,
+      "type": "time",
+      "label_key": "07_mctq__w_bed",
+      "label": "Les jours de travail… …je vais au lit la veille à (h:min)"
+    },
+    {
+      "id": "mctq_w_ready",
+      "page": 11,
+      "type": "time",
+      "label_key": "07_mctq__w_ready",
+      "label": "Les jours de travail… … je suis réellement prêt-e- à dormir à (h:min) (notez bien que certaines personnes restent éveillées un certain temps au lit par exemple en lisant !)"
+    },
+    {
+      "id": "mctq_w_lat",
+      "page": 11,
+      "type": "number",
+      "label_key": "07_mctq__w_lat",
+      "label": "Les jours de travail… … il me faut (minutes) pour m’endormir."
+    },
+    {
+      "id": "mctq_w_wake",
+      "page": 11,
+      "type": "time",
+      "label_key": "07_mctq__w_wake",
+      "label": "Les jours de travail… … je me réveille à (h:min)"
+    },
+    {
+      "id": "mctq_w_up",
+      "page": 11,
+      "type": "number",
+      "label_key": "07_mctq__w_up",
+      "label": "Les jours de travail… … je me lève après (minutes)."
+    },
+    {
+      "id": "mctq_w_alarm",
+      "page": 11,
+      "type": "radio",
+      "label_key": "07_mctq__w_alarm",
+      "label": "J’utilise un réveil les jours de travail :",
+      "scale_keys": [
+        "common__yes",
+        "common__no"
+      ],
+      "scales": [
+        "Oui",
+        "Non"
+      ],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "mctq_w_prealarm",
+      "page": 11,
+      "type": "radio",
+      "label_key": "07_mctq__w_prealarm",
+      "label": "Si oui : je me réveille régulièrement AVANT que le réveil ne sonne :",
+      "scale_keys": [
+        "common__yes",
+        "common__no"
+      ],
+      "scales": [
+        "Oui",
+        "Non"
+      ],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "mctq_f_bed",
+      "page": 11,
+      "type": "time",
+      "label_key": "07_mctq__f_bed",
+      "label": "Les jours libres (les réponses concernent les jours libres normaux hors fêtes etc...) … …je vais au lit la veille à (h:min)"
+    },
+    {
+      "id": "mctq_f_ready",
+      "page": 11,
+      "type": "time",
+      "label_key": "07_mctq__f_ready",
+      "label": "Les jours libres… … je suis réellement prêt-e- à dormir à (h:min) (notez bien que certaines personnes restent éveillées un certain temps au lit par exemple en lisant !)"
+    },
+    {
+      "id": "mctq_f_lat",
+      "page": 11,
+      "type": "number",
+      "label_key": "07_mctq__f_lat",
+      "label": "Les jours libres… … il me faut (minutes) pour m’endormir."
+    },
+    {
+      "id": "mctq_f_wake",
+      "page": 11,
+      "type": "time",
+      "label_key": "07_mctq__f_wake",
+      "label": "Les jours libres… … je me réveille à (h:min)"
+    },
+    {
+      "id": "mctq_f_up",
+      "page": 11,
+      "type": "number",
+      "label_key": "07_mctq__f_up",
+      "label": "Les jours libres… … je me lève après (minutes)."
+    },
+    {
+      "id": "mctq_f_alarm",
+      "page": 11,
+      "type": "radio",
+      "label_key": "07_mctq__f_alarm",
+      "label": "Le moment auquel je me réveille (image 5) est déterminé par un réveil :",
+      "scale_keys": [
+        "common__yes",
+        "common__no"
+      ],
+      "scales": [
+        "Oui",
+        "Non"
+      ],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "mctq_f_restr",
+      "page": 11,
+      "type": "radio",
+      "label_key": "07_mctq__f_restr",
+      "label": "Il y a des raisons particulières qui m’empêchent de choisir mes horaires de sommeil librement les jours de repos :",
+      "scale_keys": [
+        "common__yes",
+        "common__no"
+      ],
+      "scales": [
+        "Oui",
+        "Non"
+      ],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "mctq_f_reason",
+      "page": 11,
+      "type": "text",
+      "label_key": "07_mctq__f_reason",
+      "label": "Si oui, expliciter la raison (ex : hobbies, enfants, animaux…) :"
+    },
+    {
+      "id": "mctq_light_w",
+      "page": 11,
+      "type": "duration_hm",
+      "label_key": "07_mctq__light_w",
+      "label": "Combien de temps par jour passez-vous à l’extérieur (en plein air) à la lumière du jour? Les jours de travail (heures / minutes) :"
+    },
+    {
+      "id": "mctq_light_f",
+      "page": 11,
+      "type": "duration_hm",
+      "label_key": "07_mctq__light_f",
+      "label": "Combien de temps par jour passez-vous à l’extérieur (en plein air) à la lumière du jour? Les jours libres (heures / minutes) :"
+    }
+  ]
+}

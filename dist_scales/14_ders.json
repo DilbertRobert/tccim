@@ -1,0 +1,324 @@
+{
+  "scale_id": "14_ders",
+  "source_pages": [
+    22,
+    23
+  ],
+  "title_key": "14_ders__title",
+  "title": "Difficulties in Emotion Regulation Scale (DERS)",
+  "instruction_key": "14_ders__instr",
+  "instruction": "Pour chacun des énoncés suivants, veuillez indiquer à quel point ils s’appliquent à vous.",
+  "scoring": {
+    "type": "sum_with_reverse",
+    "reversed_items": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      10,
+      17,
+      20,
+      22,
+      24,
+      34
+    ],
+    "scale_min": 1,
+    "scale_max": 5,
+    "subscales": {
+      "nonacceptance": [
+        11,
+        12,
+        21,
+        23,
+        25,
+        29
+      ],
+      "goals": [
+        13,
+        18,
+        20,
+        26,
+        33
+      ],
+      "impulse": [
+        3,
+        14,
+        19,
+        24,
+        27,
+        32
+      ],
+      "awareness": [
+        2,
+        6,
+        8,
+        10,
+        17,
+        34
+      ],
+      "strategies": [
+        15,
+        16,
+        22,
+        28,
+        30,
+        31,
+        35,
+        36
+      ],
+      "clarity": [
+        1,
+        4,
+        5,
+        7,
+        9
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "ders_matrix",
+      "type": "matrix_radio",
+      "col_keys": [
+        "14_ders__c1",
+        "14_ders__c2",
+        "14_ders__c3",
+        "14_ders__c4",
+        "14_ders__c5"
+      ],
+      "cols": [
+        "1 Presque jamais (0-10 %)",
+        "2 Quelques fois (11-35%)",
+        "3 La moitié du temps (36-65%)",
+        "4 La plupart du temps (66-90%)",
+        "5 Presque toujours (91-100%)"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rows": [
+        {
+          "id": "ders_1",
+          "page": 22,
+          "label_key": "14_ders__q1",
+          "label": "Je suis clair(e) à propos de mes sentiments."
+        },
+        {
+          "id": "ders_2",
+          "page": 22,
+          "label_key": "14_ders__q2",
+          "label": "Je porte attention à comment je me sens."
+        },
+        {
+          "id": "ders_3",
+          "page": 22,
+          "label_key": "14_ders__q3",
+          "label": "Je vis mes émotions comme accablantes et hors de contrôle."
+        },
+        {
+          "id": "ders_4",
+          "page": 22,
+          "label_key": "14_ders__q4",
+          "label": "Je n’ai aucune idée sur comment je me sens."
+        },
+        {
+          "id": "ders_5",
+          "page": 22,
+          "label_key": "14_ders__q5",
+          "label": "J’ai de la difficulté à donner du sens à mes sentiments."
+        },
+        {
+          "id": "ders_6",
+          "page": 22,
+          "label_key": "14_ders__q6",
+          "label": "Je suis attentif(ve) à mes sentiments."
+        },
+        {
+          "id": "ders_7",
+          "page": 22,
+          "label_key": "14_ders__q7",
+          "label": "Je sais exactement comment je me sens."
+        },
+        {
+          "id": "ders_8",
+          "page": 22,
+          "label_key": "14_ders__q8",
+          "label": "Je me soucie de ce que je ressens."
+        },
+        {
+          "id": "ders_9",
+          "page": 22,
+          "label_key": "14_ders__q9",
+          "label": "Je suis confus(e) sur ce que je ressens."
+        },
+        {
+          "id": "ders_10",
+          "page": 22,
+          "label_key": "14_ders__q10",
+          "label": "Quand je suis bouleversé(e), je reconnais mes émotions."
+        },
+        {
+          "id": "ders_11",
+          "page": 22,
+          "label_key": "14_ders__q11",
+          "label": "Quand je suis bouleversé(e), je deviens fâché(e) contre moi de me sentir ainsi."
+        },
+        {
+          "id": "ders_12",
+          "page": 22,
+          "label_key": "14_ders__q12",
+          "label": "Quand je suis bouleversé(e), je deviens embarrassé(e) de me sentir ainsi."
+        },
+        {
+          "id": "ders_13",
+          "page": 22,
+          "label_key": "14_ders__q13",
+          "label": "Quand je suis bouleversé(e), j’ai de la difficulté à faire mon travail."
+        },
+        {
+          "id": "ders_14",
+          "page": 22,
+          "label_key": "14_ders__q14",
+          "label": "Quand je suis bouleversé(e), je perds le contrôle."
+        },
+        {
+          "id": "ders_15",
+          "page": 22,
+          "label_key": "14_ders__q15",
+          "label": "Quand je suis bouleversé(e), je crois que je vais demeurer ainsi pour longtemps."
+        },
+        {
+          "id": "ders_16",
+          "page": 22,
+          "label_key": "14_ders__q16",
+          "label": "Quand je suis bouleversé(e), je crois que je vais finir par me sentir très déprimé(e)."
+        },
+        {
+          "id": "ders_17",
+          "page": 22,
+          "label_key": "14_ders__q17",
+          "label": "Quand je suis bouleversé(e), je crois que mes sentiments sont valables et importants."
+        },
+        {
+          "id": "ders_18",
+          "page": 22,
+          "label_key": "14_ders__q18",
+          "label": "Quand je suis bouleversé(e), j’ai de la difficulté à me concentrer sur d’autres choses."
+        },
+        {
+          "id": "ders_19",
+          "page": 22,
+          "label_key": "14_ders__q19",
+          "label": "Quand je suis bouleversé(e), j’ai le sentiment de perdre le contrôle."
+        },
+        {
+          "id": "ders_20",
+          "page": 22,
+          "label_key": "14_ders__q20",
+          "label": "Quand je suis bouleversé(e), je peux encore accomplir mes tâches."
+        },
+        {
+          "id": "ders_21",
+          "page": 22,
+          "label_key": "14_ders__q21",
+          "label": "Quand je suis bouleversé(e), j’ai honte de me sentir ainsi."
+        },
+        {
+          "id": "ders_22",
+          "page": 22,
+          "label_key": "14_ders__q22",
+          "label": "Quand je suis bouleversé(e), je sais que je peux trouver une façon de me sentir éventuellement mieux."
+        },
+        {
+          "id": "ders_23",
+          "page": 22,
+          "label_key": "14_ders__q23",
+          "label": "Quand je suis bouleversé(e), je sens que je suis faible."
+        },
+        {
+          "id": "ders_24",
+          "page": 23,
+          "label_key": "14_ders__q24",
+          "label": "Quand je suis bouleversé(e), je sens que je peux demeurer en contrôle de mes comportements."
+        },
+        {
+          "id": "ders_25",
+          "page": 23,
+          "label_key": "14_ders__q25",
+          "label": "Quand je suis bouleversé(e), je me sens coupable de me sentir ainsi."
+        },
+        {
+          "id": "ders_26",
+          "page": 23,
+          "label_key": "14_ders__q26",
+          "label": "Quand je suis bouleversé(e), j’ai de la difficulté à me concentrer."
+        },
+        {
+          "id": "ders_27",
+          "page": 23,
+          "label_key": "14_ders__q27",
+          "label": "Quand je suis bouleversé(e), j’ai de la difficulté à contrôler mes comportements."
+        },
+        {
+          "id": "ders_28",
+          "page": 23,
+          "label_key": "14_ders__q28",
+          "label": "Quand je suis bouleversé(e), je crois qu’il n’y a rien que je puisse faire pour me sentir mieux."
+        },
+        {
+          "id": "ders_29",
+          "page": 23,
+          "label_key": "14_ders__q29",
+          "label": "Quand je suis bouleversé(e), je me fâche envers moi-même de me sentir ainsi."
+        },
+        {
+          "id": "ders_30",
+          "page": 23,
+          "label_key": "14_ders__q30",
+          "label": "Quand je suis bouleversé(e), je commence à me sentir très mal à mon sujet."
+        },
+        {
+          "id": "ders_31",
+          "page": 23,
+          "label_key": "14_ders__q31",
+          "label": "Quand je suis bouleversé(e), je crois que m’apitoyer sur mon sort est tout ce que je peux faire."
+        },
+        {
+          "id": "ders_32",
+          "page": 23,
+          "label_key": "14_ders__q32",
+          "label": "Lorsque je suis bouleversé(e), je perds le contrôle sur mes comportements."
+        },
+        {
+          "id": "ders_33",
+          "page": 23,
+          "label_key": "14_ders__q33",
+          "label": "Quand je suis bouleversé(e), j’ai de la difficulté à penser à autre chose."
+        },
+        {
+          "id": "ders_34",
+          "page": 23,
+          "label_key": "14_ders__q34",
+          "label": "Lorsque je suis bouleversé(e), je prends le temps de comprendre ce que je ressens vraiment."
+        },
+        {
+          "id": "ders_35",
+          "page": 23,
+          "label_key": "14_ders__q35",
+          "label": "Quand je suis bouleversé(e), ça me prend beaucoup de temps pour me sentir mieux"
+        },
+        {
+          "id": "ders_36",
+          "page": 23,
+          "label_key": "14_ders__q36",
+          "label": "Quand je suis bouleversé(e), je ressens mes émotions de façon accablante."
+        }
+      ]
+    }
+  ]
+}

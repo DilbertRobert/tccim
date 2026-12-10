@@ -1,0 +1,324 @@
+{
+  "scale_id": "09_nsi_nightmares",
+  "source_pages": [
+    13,
+    14
+  ],
+  "title_key": "09_nsi__title",
+  "title": "Nightmare severity index - Index de sévérité des cauchemars",
+  "instruction_key": "09_nsi__instr",
+  "instruction": "Pour chacune des questions, veuillez encercler le chiffre correspondant à votre réponse (dernier mois) :",
+  "scoring": {
+    "type": "sum",
+    "items": [
+      "nsi_1",
+      "nsi_2",
+      "nsi_3",
+      "nsi_4",
+      "nsi_5",
+      "nsi_6",
+      "nsi_7",
+      "nsi_8",
+      "nsi_9"
+    ],
+    "min": 0,
+    "max": 45
+  },
+  "items": [
+    {
+      "id": "nsi_1",
+      "page": 13,
+      "type": "radio",
+      "label_key": "09_nsi__q1",
+      "label": "1. Veuillez estimer la fréquence à laquelle vos mauvais rêves vous réveillent : (Définition : les cauchemars sont des mauvais rêves qui ont pour conséquence le réveil)",
+      "scale_keys": [
+        "09_nsi__freq0",
+        "09_nsi__freq1",
+        "09_nsi__freq2",
+        "09_nsi__freq3",
+        "09_nsi__freq4",
+        "09_nsi__freq5"
+      ],
+      "scales": [
+        "≤1x/mois",
+        ">1x/mois",
+        "1x/semaine",
+        ">1x/semaine",
+        "1x/nuit",
+        ">1x/nuit"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_2",
+      "page": 13,
+      "type": "radio",
+      "label_key": "09_nsi__q2",
+      "label": "2. Veuillez estimer l’intensité émotionnelle de vos cauchemars :",
+      "scale_keys": [
+        "09_nsi__int0",
+        "09_nsi__int1",
+        "09_nsi__int2",
+        "09_nsi__int3",
+        "09_nsi__int4",
+        "09_nsi__int5"
+      ],
+      "scales": [
+        "0 (Très faible)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très forte)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_3",
+      "page": 13,
+      "type": "radio",
+      "label_key": "09_nsi__q3",
+      "label": "3. Veuillez estimer la fréquence à laquelle vos cauchemars impliquent des menaces vitales sur la sécurité ou l’intégrité physique.",
+      "scale_keys": [
+        "09_nsi__freq0",
+        "09_nsi__freq1",
+        "09_nsi__freq2",
+        "09_nsi__freq3",
+        "09_nsi__freq4",
+        "09_nsi__freq5"
+      ],
+      "scales": [
+        "≤1x/mois",
+        ">1x/mois",
+        "1x/semaine",
+        ">1x/semaine",
+        "1x/nuit",
+        ">1x/nuit"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_4",
+      "page": 13,
+      "type": "radio",
+      "label_key": "09_nsi__q4",
+      "label": "4. Veuillez estimer de quelle façon vos cauchemars perturbent votre fonctionnement global en journée :",
+      "scale_keys": [
+        "09_nsi__imp0",
+        "09_nsi__imp1",
+        "09_nsi__imp2",
+        "09_nsi__imp3",
+        "09_nsi__imp4",
+        "09_nsi__imp5"
+      ],
+      "scales": [
+        "0 (Aucun impact sur ma journée)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très perturbants)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_5",
+      "page": 13,
+      "type": "radio",
+      "label_key": "09_nsi__q5",
+      "label": "5. Veuillez estimer de quelle façon vos cauchemars perturbent votre humeur en journée :",
+      "scale_keys": [
+        "09_nsi__imp0",
+        "09_nsi__imp1",
+        "09_nsi__imp2",
+        "09_nsi__imp3",
+        "09_nsi__imp4",
+        "09_nsi__imp5"
+      ],
+      "scales": [
+        "0 (Aucun impact sur ma journée)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très perturbants)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_6",
+      "page": 14,
+      "type": "radio",
+      "label_key": "09_nsi__q6",
+      "label": "6. Veuillez estimer de quelle façon vos cauchemars perturbent votre concentration / mémoire en journée :",
+      "scale_keys": [
+        "09_nsi__imp0",
+        "09_nsi__imp1",
+        "09_nsi__imp2",
+        "09_nsi__imp3",
+        "09_nsi__imp4",
+        "09_nsi__imp5"
+      ],
+      "scales": [
+        "0 (Aucun impact sur ma journée)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très perturbants)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_7",
+      "page": 14,
+      "type": "radio",
+      "label_key": "09_nsi__q7",
+      "label": "7. Veuillez estimer de quelle façon vos cauchemars impactent votre capacité d’éveil (somnolence) en journée :",
+      "scale_keys": [
+        "09_nsi__imp0",
+        "09_nsi__imp1",
+        "09_nsi__imp2",
+        "09_nsi__imp3",
+        "09_nsi__imp4",
+        "09_nsi__imp5"
+      ],
+      "scales": [
+        "0 (Aucun impact sur ma journée)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très perturbants)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_8",
+      "page": 14,
+      "type": "radio",
+      "label_key": "09_nsi__q8",
+      "label": "8. Veuillez estimer de quelle façon vos cauchemars perturbent votre endormissement :",
+      "scale_keys": [
+        "09_nsi__imp_short0",
+        "09_nsi__imp_short1",
+        "09_nsi__imp_short2",
+        "09_nsi__imp_short3",
+        "09_nsi__imp_short4",
+        "09_nsi__imp_short5"
+      ],
+      "scales": [
+        "0 (Aucun impact)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très perturbant)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_9",
+      "page": 14,
+      "type": "radio",
+      "label_key": "09_nsi__q9",
+      "label": "9. Veuillez estimer de quelle façon vos cauchemars perturbent la continuité de votre sommeil:",
+      "scale_keys": [
+        "09_nsi__imp_short0",
+        "09_nsi__imp_short1",
+        "09_nsi__imp_short2",
+        "09_nsi__imp_short3",
+        "09_nsi__imp_short4",
+        "09_nsi__imp_short5"
+      ],
+      "scales": [
+        "0 (Aucun impact)",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 (Très perturbant)"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nsi_10",
+      "page": 14,
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "label_key": "09_nsi__q10",
+      "label": "10. Quel pourcentage de vos cauchemars sont des cauchemars récurrents ?"
+    },
+    {
+      "id": "nsi_11",
+      "page": 14,
+      "type": "textarea",
+      "label_key": "09_nsi__q11",
+      "label": "11. Quel est(sont) le(s) thème(s) récurrent(s) de vos cauchemars ?"
+    }
+  ]
+}

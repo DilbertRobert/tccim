@@ -1,0 +1,399 @@
+{
+  "scale_id": "04_had",
+  "source_pages": [
+    6
+  ],
+  "title_key": "04_had__title",
+  "title": "Echelle HAD (Hospital Anxiety and Depression scale)",
+  "instruction_key": "04_had__instr",
+  "instruction": "Soulignez la réponse qui exprime le mieux ce que vous avez éprouvé au cours de la semaine qui vient de s’écouler. Votre réaction immédiate à chaque question fournira probablement une meilleure indication de ce que vous éprouvez, qu’une réponse longuement méditée.",
+  "scoring": {
+    "type": "subscales",
+    "subscales": {
+      "A": [
+        "had_1",
+        "had_3",
+        "had_5",
+        "had_7",
+        "had_9",
+        "had_11",
+        "had_13"
+      ],
+      "D": [
+        "had_2",
+        "had_4",
+        "had_6",
+        "had_8",
+        "had_10",
+        "had_12",
+        "had_14"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "had_1",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q1",
+      "label": "A. Je me sens tendu ou énervé :",
+      "scale_keys": [
+        "04_had__q1_o0",
+        "04_had__q1_o1",
+        "04_had__q1_o2",
+        "04_had__q1_o3"
+      ],
+      "scales": [
+        "La plupart du temps",
+        "Souvent",
+        "De temps en temps",
+        "Jamais"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_2",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q2",
+      "label": "D. Je prends plaisir aux mêmes choses qu'autrefois :",
+      "scale_keys": [
+        "04_had__q2_o0",
+        "04_had__q2_o1",
+        "04_had__q2_o2",
+        "04_had__q2_o3"
+      ],
+      "scales": [
+        "Oui, tout autant",
+        "Pas autant",
+        "Un peu seulement",
+        "Presque plus"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "had_3",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q3",
+      "label": "A. J'ai une sensation de peur comme si quelque chose d'horrible allait m'arriver :",
+      "scale_keys": [
+        "04_had__q3_o0",
+        "04_had__q3_o1",
+        "04_had__q3_o2",
+        "04_had__q3_o3"
+      ],
+      "scales": [
+        "Oui, très nettement",
+        "Oui, mais ce n'est pas trop grave",
+        "Un peu, mais cela ne m'inquiète pas",
+        "Pas du tout"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_4",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q4",
+      "label": "D. Je ris facilement et vois le bon côté des choses :",
+      "scale_keys": [
+        "04_had__q4_o0",
+        "04_had__q4_o1",
+        "04_had__q4_o2",
+        "04_had__q4_o3"
+      ],
+      "scales": [
+        "Autant que par le passé",
+        "Plus autant qu'avant",
+        "Vraiment moins qu'avant",
+        "Plus du tout"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "had_5",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q5",
+      "label": "A. Je me fais du souci :",
+      "scale_keys": [
+        "04_had__q5_o0",
+        "04_had__q5_o1",
+        "04_had__q5_o2",
+        "04_had__q5_o3"
+      ],
+      "scales": [
+        "Très souvent",
+        "Assez souvent",
+        "Occasionnellement",
+        "Très occasionnellement"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_6",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q6",
+      "label": "D. Je suis de bonne humeur :",
+      "scale_keys": [
+        "04_had__q6_o0",
+        "04_had__q6_o1",
+        "04_had__q6_o2",
+        "04_had__q6_o3"
+      ],
+      "scales": [
+        "Jamais",
+        "Rarement",
+        "Assez souvent",
+        "La plupart du temps"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_7",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q7",
+      "label": "A. Je peux rester tranquillement assis à ne rien faire et me sens décontracté :",
+      "scale_keys": [
+        "04_had__q7_o0",
+        "04_had__q7_o1",
+        "04_had__q7_o2",
+        "04_had__q7_o3"
+      ],
+      "scales": [
+        "Oui, quoi qu'il arrive",
+        "Oui, en général",
+        "Rarement",
+        "Jamais"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "had_8",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q8",
+      "label": "D. J'ai l'impression de fonctionner au ralenti :",
+      "scale_keys": [
+        "04_had__q8_o0",
+        "04_had__q8_o1",
+        "04_had__q8_o2",
+        "04_had__q8_o3"
+      ],
+      "scales": [
+        "Presque toujours",
+        "Très souvent",
+        "Parfois",
+        "Jamais"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_9",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q9",
+      "label": "A. J'éprouve des sensations de peur et j'ai l'estomac noué :",
+      "scale_keys": [
+        "04_had__q9_o0",
+        "04_had__q9_o1",
+        "04_had__q9_o2",
+        "04_had__q9_o3"
+      ],
+      "scales": [
+        "Jamais",
+        "Parfois",
+        "Assez souvent",
+        "Très souvent"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "had_10",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q10",
+      "label": "D. Je ne m'intéresse plus à mon apparence :",
+      "scale_keys": [
+        "04_had__q10_o0",
+        "04_had__q10_o1",
+        "04_had__q10_o2",
+        "04_had__q10_o3"
+      ],
+      "scales": [
+        "Plus du tout",
+        "Je n'y accorde pas autant d'attention que je le devrais",
+        "Il se peut que je n'y fasse plus autant attention",
+        "J'y prête autant attention que par le passé"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_11",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q11",
+      "label": "A. J'ai la bougeotte et n'arrive pas à tenir en place :",
+      "scale_keys": [
+        "04_had__q11_o0",
+        "04_had__q11_o1",
+        "04_had__q11_o2",
+        "04_had__q11_o3"
+      ],
+      "scales": [
+        "Oui, c'est tout à fait le cas",
+        "Un peu",
+        "Pas tellement",
+        "Pas du tout"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_12",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q12",
+      "label": "D. Je me réjouis d'avance à l'idée de faire certaines choses :",
+      "scale_keys": [
+        "04_had__q12_o0",
+        "04_had__q12_o1",
+        "04_had__q12_o2",
+        "04_had__q12_o3"
+      ],
+      "scales": [
+        "Autant qu'avant",
+        "Un peu moins qu'avant",
+        "Bien moins qu'avant",
+        "Presque jamais"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "had_13",
+      "page": 6,
+      "subscale": "A",
+      "type": "radio",
+      "label_key": "04_had__q13",
+      "label": "A. J'éprouve des sensations soudaines de panique :",
+      "scale_keys": [
+        "04_had__q13_o0",
+        "04_had__q13_o1",
+        "04_had__q13_o2",
+        "04_had__q13_o3"
+      ],
+      "scales": [
+        "Vraiment très souvent",
+        "Assez souvent",
+        "Pas très souvent",
+        "Jamais"
+      ],
+      "values": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "had_14",
+      "page": 6,
+      "subscale": "D",
+      "type": "radio",
+      "label_key": "04_had__q14",
+      "label": "D. Je peux prendre plaisir à un bon livre ou à une bonne émission de radio ou de télévision :",
+      "scale_keys": [
+        "04_had__q14_o0",
+        "04_had__q14_o1",
+        "04_had__q14_o2",
+        "04_had__q14_o3"
+      ],
+      "scales": [
+        "Souvent",
+        "Parfois",
+        "Rarement",
+        "Très rarement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "scale_id": "20_stai_yb",
+  "source_pages": [
+    31,
+    32
+  ],
+  "title_key": "20_stai_yb__title",
+  "title": "QUESTIONNAIRE D'AUTO-EVALUATION STAI FORME Y-B (C.D. SPIELBERGER, 1983 - Traduction française : M.B. SCHWEITZER et I. PAULHAN, 1990)",
+  "instruction_key": "20_stai_yb__instr",
+  "instruction": "CONSIGNES : Un certain nombre de phrases que l'on utilise pour se décrire sont données ci-dessous. Lisez chaque phrase, puis marquez d'une croix, parmi les 4 points à droite, celui qui correspond le mieux à ce que vous ressentez généralement. Il n'y a pas de bonnes ni de mauvaises réponses. Ne passez pas trop de temps sur l'une ou l'autre de ces propositions et indiquez la réponse qui décrit le mieux vos sentiments habituels.",
+  "scoring": {
+    "type": "sum_with_reverse",
+    "reversed_items": [
+      21,
+      23,
+      26,
+      27,
+      30,
+      33,
+      34,
+      36,
+      39
+    ],
+    "scale_min": 1,
+    "scale_max": 4,
+    "min": 20,
+    "max": 80
+  },
+  "items": [
+    {
+      "id": "stai_yb_matrix",
+      "type": "matrix_radio",
+      "col_keys": [
+        "20_stai_yb__c1",
+        "20_stai_yb__c2",
+        "20_stai_yb__c3",
+        "20_stai_yb__c4"
+      ],
+      "cols": [
+        "Presque jamais",
+        "Parfois",
+        "Souvent",
+        "Presque toujours"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rows": [
+        {
+          "id": "stai_yb_21",
+          "page": 31,
+          "label_key": "20_stai_yb__q21",
+          "label": "21. Je me sens de bonne humeur, aimable."
+        },
+        {
+          "id": "stai_yb_22",
+          "page": 31,
+          "label_key": "20_stai_yb__q22",
+          "label": "22. Je me sens nerveux (nerveuse) et agité (e)."
+        },
+        {
+          "id": "stai_yb_23",
+          "page": 31,
+          "label_key": "20_stai_yb__q23",
+          "label": "23. Je me sens content(e) de moi."
+        },
+        {
+          "id": "stai_yb_24",
+          "page": 31,
+          "label_key": "20_stai_yb__q24",
+          "label": "24. Je voudrais être aussi heureux (heureuse) que les autres semblent l'être."
+        },
+        {
+          "id": "stai_yb_25",
+          "page": 31,
+          "label_key": "20_stai_yb__q25",
+          "label": "25. J'ai un sentiment d'échec."
+        },
+        {
+          "id": "stai_yb_26",
+          "page": 31,
+          "label_key": "20_stai_yb__q26",
+          "label": "26. Je me sens reposé(e)."
+        },
+        {
+          "id": "stai_yb_27",
+          "page": 31,
+          "label_key": "20_stai_yb__q27",
+          "label": "27. J'ai tout mon sang-froid."
+        },
+        {
+          "id": "stai_yb_28",
+          "page": 31,
+          "label_key": "20_stai_yb__q28",
+          "label": "28. J'ai l'impression que les difficultés s'accumulent à un tel point que je ne peux plus les surmonter."
+        },
+        {
+          "id": "stai_yb_29",
+          "page": 31,
+          "label_key": "20_stai_yb__q29",
+          "label": "29. Je m'inquiète à propos de choses sans importance."
+        },
+        {
+          "id": "stai_yb_30",
+          "page": 31,
+          "label_key": "20_stai_yb__q30",
+          "label": "30. Je suis heureux(se)."
+        },
+        {
+          "id": "stai_yb_31",
+          "page": 31,
+          "label_key": "20_stai_yb__q31",
+          "label": "31. J'ai des pensées qui me perturbent."
+        },
+        {
+          "id": "stai_yb_32",
+          "page": 32,
+          "label_key": "20_stai_yb__q32",
+          "label": "32. Je manque de confiance en moi."
+        },
+        {
+          "id": "stai_yb_33",
+          "page": 32,
+          "label_key": "20_stai_yb__q33",
+          "label": "33. Je me sens sans inquiétude, en sécurité, en sûreté."
+        },
+        {
+          "id": "stai_yb_34",
+          "page": 32,
+          "label_key": "20_stai_yb__q34",
+          "label": "34. Je prends facilement des décisions."
+        },
+        {
+          "id": "stai_yb_35",
+          "page": 32,
+          "label_key": "20_stai_yb__q35",
+          "label": "35. Je me sens incompétent(e), pas à la hauteur."
+        },
+        {
+          "id": "stai_yb_36",
+          "page": 32,
+          "label_key": "20_stai_yb__q36",
+          "label": "36. Je suis satisfait(e)."
+        },
+        {
+          "id": "stai_yb_37",
+          "page": 32,
+          "label_key": "20_stai_yb__q37",
+          "label": "37. Des idées sans importance trottant dans ma tête me dérangent."
+        },
+        {
+          "id": "stai_yb_38",
+          "page": 32,
+          "label_key": "20_stai_yb__q38",
+          "label": "38. Je prends les déceptions tellement à coeur que je les oublie difficilement."
+        },
+        {
+          "id": "stai_yb_39",
+          "page": 32,
+          "label_key": "20_stai_yb__q39",
+          "label": "39. Je suis une personne posée, solide, stable."
+        },
+        {
+          "id": "stai_yb_40",
+          "page": 32,
+          "label_key": "20_stai_yb__q40",
+          "label": "40. Je deviens tendu(e) et agité(e) quand je réfléchis à mes soucis."
+        }
+      ]
+    }
+  ]
+}

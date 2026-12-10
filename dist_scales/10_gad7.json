@@ -1,0 +1,77 @@
+{
+  "scale_id": "10_gad7",
+  "source_pages": [
+    15
+  ],
+  "title_key": "10_gad7__title",
+  "title": "GAD-7",
+  "instruction_key": "10_gad7__instr",
+  "instruction": "Au cours des 14 derniers jours, à quelle fréquence avez-vous été dérangé(e) par les problèmes suivants? (Utilisez un « ✓ » pour indiquer votre réponse)",
+  "scoring": {
+    "type": "sum",
+    "min": 0,
+    "max": 21
+  },
+  "items": [
+    {
+      "id": "gad7_matrix",
+      "page": 15,
+      "type": "matrix_radio",
+      "col_keys": [
+        "10_gad7__c0",
+        "10_gad7__c1",
+        "10_gad7__c2",
+        "10_gad7__c3"
+      ],
+      "cols": [
+        "Jamais",
+        "Plusieurs jours",
+        "Plus de la moitié des jours",
+        "Presque tous les jours"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "id": "gad7_1",
+          "label_key": "10_gad7__q1",
+          "label": "1. Sentiment de nervosité, d'anxiété ou de tension"
+        },
+        {
+          "id": "gad7_2",
+          "label_key": "10_gad7__q2",
+          "label": "2. Incapable d'arrêter de vous inquiéter ou de contrôler vos inquiétudes"
+        },
+        {
+          "id": "gad7_3",
+          "label_key": "10_gad7__q3",
+          "label": "3. Inquiétudes excessives à propos de tout et de rien"
+        },
+        {
+          "id": "gad7_4",
+          "label_key": "10_gad7__q4",
+          "label": "4. Difficulté à se détendre"
+        },
+        {
+          "id": "gad7_5",
+          "label_key": "10_gad7__q5",
+          "label": "5. Agitation telle qu'il est difficile de rester tranquille"
+        },
+        {
+          "id": "gad7_6",
+          "label_key": "10_gad7__q6",
+          "label": "6. Devenir facilement contrarié(e) ou irritable"
+        },
+        {
+          "id": "gad7_7",
+          "label_key": "10_gad7__q7",
+          "label": "7. Avoir peur que quelque chose d'épouvantable puisse arriver"
+        }
+      ]
+    }
+  ]
+}

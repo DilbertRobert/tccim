@@ -1,0 +1,176 @@
+{
+  "scale_id": "19_stai_ya",
+  "source_pages": [
+    29,
+    30
+  ],
+  "title_key": "19_stai_ya__title",
+  "title": "QUESTIONNAIRE D'AUTO-EVALUATION STAI FORME Y-A (C.D. SPIELBERGER, 1983 - Traduction française : M.B. SCHWEITZER et I. PAULHAN, 1990)",
+  "instruction_key": "19_stai_ya__instr",
+  "instruction": "CONSIGNES : Un certain nombre de phrases que l'on utilise pour se décrire sont données ci-dessous. Lisez chaque phrase, puis marquez d'une croix, parmi les quatre points à droite, celui qui correspond le mieux à ce que vous ressentez à l'instant, juste en ce moment. Il n'y a pas de bonnes ni de mauvaises réponses. Ne passez pas trop de temps sur l'une ou l'autre de ces propositions, et indiquez la réponse qui décrit le mieux vos sentiments actuels.",
+  "scoring": {
+    "type": "sum_with_reverse",
+    "reversed_items": [
+      1,
+      2,
+      5,
+      8,
+      10,
+      11,
+      15,
+      16,
+      19,
+      20
+    ],
+    "scale_min": 1,
+    "scale_max": 4,
+    "min": 20,
+    "max": 80
+  },
+  "items": [
+    {
+      "id": "stai_ya_matrix",
+      "type": "matrix_radio",
+      "col_keys": [
+        "19_stai_ya__c1",
+        "19_stai_ya__c2",
+        "19_stai_ya__c3",
+        "19_stai_ya__c4"
+      ],
+      "cols": [
+        "Non",
+        "Plutôt non",
+        "Plutôt oui",
+        "Oui"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rows": [
+        {
+          "id": "stai_ya_1",
+          "page": 29,
+          "label_key": "19_stai_ya__q1",
+          "label": "1. Je me sens calme."
+        },
+        {
+          "id": "stai_ya_2",
+          "page": 29,
+          "label_key": "19_stai_ya__q2",
+          "label": "2. Je me sens en sécurité, sans inquiétude, en sûreté."
+        },
+        {
+          "id": "stai_ya_3",
+          "page": 29,
+          "label_key": "19_stai_ya__q3",
+          "label": "3. Je suis tendu(e), crispé(e)."
+        },
+        {
+          "id": "stai_ya_4",
+          "page": 29,
+          "label_key": "19_stai_ya__q4",
+          "label": "4. Je me sens surmené(e)."
+        },
+        {
+          "id": "stai_ya_5",
+          "page": 29,
+          "label_key": "19_stai_ya__q5",
+          "label": "5. Je me sens tranquille, bien dans ma peau."
+        },
+        {
+          "id": "stai_ya_6",
+          "page": 29,
+          "label_key": "19_stai_ya__q6",
+          "label": "6. Je me sens ému(e), bouleversé(e), contrarié(e)."
+        },
+        {
+          "id": "stai_ya_7",
+          "page": 29,
+          "label_key": "19_stai_ya__q7",
+          "label": "7. L'idée de malheurs éventuels me tracasse en ce moment."
+        },
+        {
+          "id": "stai_ya_8",
+          "page": 29,
+          "label_key": "19_stai_ya__q8",
+          "label": "8. Je me sens content(e)."
+        },
+        {
+          "id": "stai_ya_9",
+          "page": 29,
+          "label_key": "19_stai_ya__q9",
+          "label": "9. Je me sens effrayé(e)."
+        },
+        {
+          "id": "stai_ya_10",
+          "page": 29,
+          "label_key": "19_stai_ya__q10",
+          "label": "10. Je me sens à mon aise."
+        },
+        {
+          "id": "stai_ya_11",
+          "page": 29,
+          "label_key": "19_stai_ya__q11",
+          "label": "11. Je sens que j'ai confiance en moi."
+        },
+        {
+          "id": "stai_ya_12",
+          "page": 29,
+          "label_key": "19_stai_ya__q12",
+          "label": "12. Je me sens nerveux (nerveuse), irritable."
+        },
+        {
+          "id": "stai_ya_13",
+          "page": 30,
+          "label_key": "19_stai_ya__q13",
+          "label": "13. J'ai la frousse, la trouille (j'ai peur)."
+        },
+        {
+          "id": "stai_ya_14",
+          "page": 30,
+          "label_key": "19_stai_ya__q14",
+          "label": "14. Je me sens indécis(e)."
+        },
+        {
+          "id": "stai_ya_15",
+          "page": 30,
+          "label_key": "19_stai_ya__q15",
+          "label": "15. Je suis décontracté(e), détendu(e)."
+        },
+        {
+          "id": "stai_ya_16",
+          "page": 30,
+          "label_key": "19_stai_ya__q16",
+          "label": "16. Je suis satisfait(e)."
+        },
+        {
+          "id": "stai_ya_17",
+          "page": 30,
+          "label_key": "19_stai_ya__q17",
+          "label": "17. Je suis inquiet, soucieux (inquiète, soucieuse)."
+        },
+        {
+          "id": "stai_ya_18",
+          "page": 30,
+          "label_key": "19_stai_ya__q18",
+          "label": "18. Je ne sais plus où j'en suis, je me sens déconcerté(e), dérouté(e)."
+        },
+        {
+          "id": "stai_ya_19",
+          "page": 30,
+          "label_key": "19_stai_ya__q19",
+          "label": "19. Je me sens solide, posé(e), pondéré(e), réfléchi(e)."
+        },
+        {
+          "id": "stai_ya_20",
+          "page": 30,
+          "label_key": "19_stai_ya__q20",
+          "label": "20. Je me sens de bonne humeur, aimable."
+        }
+      ]
+    }
+  ]
+}

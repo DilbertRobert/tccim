@@ -1,0 +1,198 @@
+{
+  "scale_id": "12_has_hyperarousal",
+  "source_pages": [
+    18
+  ],
+  "title_key": "12_has__title",
+  "title": "The Hyperarousal Scale (HAS) - Echelle d’hyperéveil",
+  "instruction_key": "12_has__instr",
+  "instruction": "Pour chacun des énoncés suivants, veuillez indiquer à quel point ils s’appliquent à vous.",
+  "scoring": {
+    "type": "sum",
+    "min": 0,
+    "max": 78
+  },
+  "items": [
+    {
+      "id": "has_matrix",
+      "page": 18,
+      "type": "matrix_radio",
+      "col_keys": [
+        "12_has__c0",
+        "12_has__c1",
+        "12_has__c2",
+        "12_has__c3"
+      ],
+      "cols": [
+        "0 = Pas du tout",
+        "1 = Un peu",
+        "2 = Beaucoup",
+        "3 = Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "id": "has_1",
+          "page": 18,
+          "label_key": "12_has__q1",
+          "label": "Je suis bien organisé.e"
+        },
+        {
+          "id": "has_2",
+          "page": 18,
+          "label_key": "12_has__q2",
+          "label": "Je suis lent à me réveiller le matin"
+        },
+        {
+          "id": "has_3",
+          "page": 18,
+          "label_key": "12_has__q3",
+          "label": "Je suis un.e travailler.use minutieux.se"
+        },
+        {
+          "id": "has_4",
+          "page": 18,
+          "label_key": "12_has__q4",
+          "label": "Mon cerveau ne s’arrête jamais"
+        },
+        {
+          "id": "has_5",
+          "page": 18,
+          "label_key": "12_has__q5",
+          "label": "Je pense souvent aux émotions"
+        },
+        {
+          "id": "has_6",
+          "page": 18,
+          "label_key": "12_has__q6",
+          "label": "La lumière forte, les foules, le bruit, ou le trafic me dérangent"
+        },
+        {
+          "id": "has_7",
+          "page": 18,
+          "label_key": "12_has__q7",
+          "label": "Les soirées sont mon moment favori"
+        },
+        {
+          "id": "has_8",
+          "page": 18,
+          "label_key": "12_has__q8",
+          "label": "Je ne parviens pas à faire des siestes même si j’essaie"
+        },
+        {
+          "id": "has_9",
+          "page": 18,
+          "label_key": "12_has__q9",
+          "label": "J’ai tendance à anticiper les problèmes"
+        },
+        {
+          "id": "has_10",
+          "page": 18,
+          "label_key": "12_has__q10",
+          "label": "Ma chambre est en désordre"
+        },
+        {
+          "id": "has_11",
+          "page": 18,
+          "label_key": "12_has__q11",
+          "label": "Je prends les choses personnellement"
+        },
+        {
+          "id": "has_12",
+          "page": 18,
+          "label_key": "12_has__q12",
+          "label": "Je suis perturbé.e quand beaucoup de choses se passent en même temps"
+        },
+        {
+          "id": "has_13",
+          "page": 18,
+          "label_key": "12_has__q13",
+          "label": "Je suis doué.e avec les détails"
+        },
+        {
+          "id": "has_14",
+          "page": 18,
+          "label_key": "12_has__q14",
+          "label": "J’ai de la difficulté à m’endormir"
+        },
+        {
+          "id": "has_15",
+          "page": 18,
+          "label_key": "12_has__q15",
+          "label": "Je suis une personne vigilante"
+        },
+        {
+          "id": "has_16",
+          "page": 18,
+          "label_key": "12_has__q16",
+          "label": "Dans mon lit le soir mes pensées ne s’arrêtent pas"
+        },
+        {
+          "id": "has_17",
+          "page": 18,
+          "label_key": "12_has__q17",
+          "label": "Un bruit soudain et fort me provoquerait une réaction prolongée"
+        },
+        {
+          "id": "has_18",
+          "page": 18,
+          "label_key": "12_has__q18",
+          "label": "Je suis trop consciencieux.se"
+        },
+        {
+          "id": "has_19",
+          "page": 18,
+          "label_key": "12_has__q19",
+          "label": "La caféine m’affecte fortement"
+        },
+        {
+          "id": "has_20",
+          "page": 18,
+          "label_key": "12_has__q20",
+          "label": "Quand les choses se passent mal, j’ai tendance à me déprimer"
+        },
+        {
+          "id": "has_21",
+          "page": 18,
+          "label_key": "12_has__q21",
+          "label": "Ma routine est prédictible"
+        },
+        {
+          "id": "has_22",
+          "page": 18,
+          "label_key": "12_has__q22",
+          "label": "Certaines pensées reviennent trop souvent"
+        },
+        {
+          "id": "has_23",
+          "page": 18,
+          "label_key": "12_has__q23",
+          "label": "Je prends beaucoup de temps pour prendre des décisions"
+        },
+        {
+          "id": "has_24",
+          "page": 18,
+          "label_key": "12_has__q24",
+          "label": "L’alcool me rend somnolent"
+        },
+        {
+          "id": "has_25",
+          "page": 18,
+          "label_key": "12_has__q25",
+          "label": "J’ai facilement les larmes aux yeux"
+        },
+        {
+          "id": "has_26",
+          "page": 18,
+          "label_key": "12_has__q26",
+          "label": "Je repense aux mêmes choses longtemps après qu’elles se soient produites"
+        }
+      ]
+    }
+  ]
+}

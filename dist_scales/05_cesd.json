@@ -1,0 +1,261 @@
+{
+  "scale_id": "05_cesd",
+  "source_pages": [
+    7
+  ],
+  "title_key": "05_cesd__title",
+  "title": "Echelle de dépression CES-D (Center for Epidemiologic Studies-Depression)",
+  "instruction_key": "05_cesd__instr",
+  "instruction": "Durant la semaine dernière j'ai trouvé que : (Cocher les cases)",
+  "scoring": {
+    "type": "sum",
+    "min": 0,
+    "max": 60
+  },
+  "items": [
+    {
+      "id": "cesd_matrix",
+      "page": 7,
+      "type": "matrix_radio",
+      "col_keys": [
+        "05_cesd__col0",
+        "05_cesd__col1",
+        "05_cesd__col2",
+        "05_cesd__col3"
+      ],
+      "cols": [
+        "Jamais / Très rarement",
+        "Occasionnellement",
+        "Assez souvent",
+        "Fréquemment / En permanence"
+      ],
+      "rows": [
+        {
+          "id": "cesd_1",
+          "label_key": "05_cesd__q1",
+          "label": "J'ai été contrarié(e) par des choses qui d'habitude ne me dérangent pas",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_2",
+          "label_key": "05_cesd__q2",
+          "label": "Je n'ai pas eu envie de manger, j'ai manqué d'appétit",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_3",
+          "label_key": "05_cesd__q3",
+          "label": "J'ai eu l'impression que je ne pouvais pas sortir du cafard, même avec l'aide de ma famille et de mes amis",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_4",
+          "label_key": "05_cesd__q4",
+          "label": "J'ai eu le sentiment d'être aussi bien que les autres",
+          "values": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "reversed": true
+        },
+        {
+          "id": "cesd_5",
+          "label_key": "05_cesd__q5",
+          "label": "J'ai eu du mal à me concentrer sur ce que je faisais",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_6",
+          "label_key": "05_cesd__q6",
+          "label": "Je me suis senti(e) déprimé(e)",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_7",
+          "label_key": "05_cesd__q7",
+          "label": "J'ai eu l'impression que toute action me demandait un effort",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_8",
+          "label_key": "05_cesd__q8",
+          "label": "J'ai été confiant(e) en l'avenir",
+          "values": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "reversed": true
+        },
+        {
+          "id": "cesd_9",
+          "label_key": "05_cesd__q9",
+          "label": "J'ai pensé que ma vie était un échec",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_10",
+          "label_key": "05_cesd__q10",
+          "label": "Je me suis senti(e) craintif(ve)",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_11",
+          "label_key": "05_cesd__q11",
+          "label": "Mon sommeil n'a pas été bon",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_12",
+          "label_key": "05_cesd__q12",
+          "label": "J'ai été heureux(se)",
+          "values": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "reversed": true
+        },
+        {
+          "id": "cesd_13",
+          "label_key": "05_cesd__q13",
+          "label": "J'ai parlé moins que d'habitude",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_14",
+          "label_key": "05_cesd__q14",
+          "label": "Je me suis senti(e) seul(e)",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_15",
+          "label_key": "05_cesd__q15",
+          "label": "Les autres ont été hostiles envers moi",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_16",
+          "page": 7,
+          "label_key": "05_cesd__q16",
+          "label": "J'ai profité de la vie",
+          "values": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "reversed": true
+        },
+        {
+          "id": "cesd_17",
+          "label_key": "05_cesd__q17",
+          "label": "J'ai eu des crises de larmes",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_18",
+          "label_key": "05_cesd__q18",
+          "label": "Je me suis senti(e) triste",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_19",
+          "label_key": "05_cesd__q19",
+          "label": "J'ai eu l'impression que les gens ne m'aimaient pas",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "cesd_20",
+          "label_key": "05_cesd__q20",
+          "label": "J'ai manqué d'entrain",
+          "values": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

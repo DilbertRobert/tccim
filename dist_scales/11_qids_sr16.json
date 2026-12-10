@@ -1,0 +1,454 @@
+{
+  "scale_id": "11_qids_sr16",
+  "source_pages": [
+    16,
+    17
+  ],
+  "title_key": "11_qids__title",
+  "title": "AUTO-QUESTIONNAIRE COURT SUR LES SYMPTOMES DE LA DÉPRESSION (Version française validée de la QIDS-SR16)",
+  "instruction_key": "11_qids__instr",
+  "instruction": "PARTIE 1 : Pour chaque item, veuillez entourer l'affirmation qui correspond le mieux à votre situation des 7 derniers jours.",
+  "scoring": {
+    "type": "qids_domain_max",
+    "domains": {
+      "sleep": [
+        "qids_1",
+        "qids_2",
+        "qids_3",
+        "qids_4"
+      ],
+      "sadness": [
+        "qids_5"
+      ],
+      "appetite_weight": [
+        "qids_6",
+        "qids_7",
+        "qids_8",
+        "qids_9"
+      ],
+      "concentration": [
+        "qids_10"
+      ],
+      "self_view": [
+        "qids_11"
+      ],
+      "suicidal_ideation": [
+        "qids_12"
+      ],
+      "interest": [
+        "qids_13"
+      ],
+      "energy": [
+        "qids_14"
+      ],
+      "psychomotor": [
+        "qids_15",
+        "qids_16"
+      ]
+    },
+    "min": 0,
+    "max": 27
+  },
+  "items": [
+    {
+      "id": "qids_1",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q1",
+      "label": "1. Endormissement :",
+      "scale_keys": [
+        "11_qids__q1_o0",
+        "11_qids__q1_o1",
+        "11_qids__q1_o2",
+        "11_qids__q1_o3"
+      ],
+      "scales": [
+        "Je ne mets jamais plus de 30 minutes à m’endormir.",
+        "Moins d'une fois sur deux, je mets au moins 30 minutes à m’endormir.",
+        "Plus d'une fois sur deux, je mets au moins 30 minutes à m’endormir.",
+        "Plus d'une fois sur deux, je mets plus d’une heure à m’endormir."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_2",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q2",
+      "label": "2. Sommeil pendant la nuit :",
+      "scale_keys": [
+        "11_qids__q2_o0",
+        "11_qids__q2_o1",
+        "11_qids__q2_o2",
+        "11_qids__q2_o3"
+      ],
+      "scales": [
+        "Je ne me réveille pas la nuit.",
+        "J’ai un sommeil agité, léger et quelques réveils brefs chaque nuit.",
+        "Je me réveille au moins une fois par nuit, mais je me rendors facilement.",
+        "Plus d'une fois sur deux, je me réveille plus d’une fois par nuit et reste éveillé(e) 20 minutes ou plus."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_3",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q3",
+      "label": "3. Réveil avant l'heure prévue :",
+      "scale_keys": [
+        "11_qids__q3_o0",
+        "11_qids__q3_o1",
+        "11_qids__q3_o2",
+        "11_qids__q3_o3"
+      ],
+      "scales": [
+        "La plupart du temps, je me réveille 30 minutes ou moins avant le moment où je dois me lever.",
+        "Plus d'une fois sur deux, je me réveille plus de 30 minutes avant le moment où je dois me lever.",
+        "Je me réveille presque toujours une heure ou plus avant le moment où je dois me lever, mais je finis par me rendormir.",
+        "Je me réveille au moins une heure avant le moment où je dois me lever et je n’arrive pas à me rendormir."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_4",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q4",
+      "label": "4. Sommeil excessif :",
+      "scale_keys": [
+        "11_qids__q4_o0",
+        "11_qids__q4_o1",
+        "11_qids__q4_o2",
+        "11_qids__q4_o3"
+      ],
+      "scales": [
+        "Je ne dors pas plus de 7 à 8 heures par nuit, et je ne fais pas de sieste dans la journée.",
+        "Je ne dors pas plus de 10 heures sur un jour entier de 24 heures, siestes comprises.",
+        "Je ne dors pas plus de 12 heures sur un jour entier de 24 heures, siestes comprises.",
+        "Je dors plus de 12 heures sur un jour entier de 24 heures, siestes comprises."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_5",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q5",
+      "label": "5. Tristesse :",
+      "scale_keys": [
+        "11_qids__q5_o0",
+        "11_qids__q5_o1",
+        "11_qids__q5_o2",
+        "11_qids__q5_o3"
+      ],
+      "scales": [
+        "Je ne me sens pas triste.",
+        "Je me sens triste moins de la moitié du temps.",
+        "Je me sens triste plus de la moitié du temps.",
+        "Je me sens triste presque tout le temps."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_6",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q6",
+      "label": "6. Diminution de l’appétit :",
+      "scale_keys": [
+        "11_qids__q6_o0",
+        "11_qids__q6_o1",
+        "11_qids__q6_o2",
+        "11_qids__q6_o3"
+      ],
+      "scales": [
+        "J’ai le même appétit que d’habitude.",
+        "Je mange un peu moins souvent ou en plus petite quantité que d’habitude.",
+        "Je mange beaucoup moins que d’habitude et seulement en me forçant.",
+        "Je mange rarement sur un jour entier de 24 heures et seulement en me forçant énormément ou quand on me persuade de manger."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_7",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q7",
+      "label": "7. Augmentation de l'appétit :",
+      "scale_keys": [
+        "11_qids__q7_o0",
+        "11_qids__q7_o1",
+        "11_qids__q7_o2",
+        "11_qids__q7_o3"
+      ],
+      "scales": [
+        "J’ai le même appétit que d’habitude.",
+        "J'éprouve le besoin de manger plus souvent que d’habitude.",
+        "Je mange régulièrement plus souvent et/ou en plus grosse quantité que d’habitude.",
+        "J'éprouve un grand besoin de manger plus que d'habitude pendant et entre les repas."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_8",
+      "page": 16,
+      "type": "radio",
+      "label_key": "11_qids__q8",
+      "label": "8. Perte de poids (au cours des 15 derniers jours) :",
+      "scale_keys": [
+        "11_qids__q8_o0",
+        "11_qids__q8_o1",
+        "11_qids__q8_o2",
+        "11_qids__q8_o3"
+      ],
+      "scales": [
+        "Mon poids n’a pas changé.",
+        "J’ai l’impression d’avoir perdu un peu de poids.",
+        "J’ai perdu 1 kg ou plus.",
+        "J’ai perdu plus de 2 kg."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_9",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q9",
+      "label": "9. Prise de poids (au cours des 15 derniers jours) :",
+      "scale_keys": [
+        "11_qids__q9_o0",
+        "11_qids__q9_o1",
+        "11_qids__q9_o2",
+        "11_qids__q9_o3"
+      ],
+      "scales": [
+        "Mon poids n’a pas changé.",
+        "J’ai l’impression d’avoir pris un peu de poids.",
+        "J’ai pris 1 kg ou plus.",
+        "J’ai pris plus de 2 kg."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_10",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q10",
+      "label": "10. Concentration/Prise de décisions :",
+      "scale_keys": [
+        "11_qids__q10_o0",
+        "11_qids__q10_o1",
+        "11_qids__q10_o2",
+        "11_qids__q10_o3"
+      ],
+      "scales": [
+        "Il n’y a aucun changement dans ma capacité habituelle à me concentrer ou à prendre des décisions.",
+        "Je me sens parfois indécis(e) ou je trouve parfois que ma concentration est limitée.",
+        "La plupart du temps, j'ai du mal à me concentrer ou à prendre des décisions.",
+        "Je n’arrive pas me concentrer assez pour lire ou je n’arrive pas à prendre des décisions même si elles sont insignifiantes."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_11",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q11",
+      "label": "11. Opinion de moi-même :",
+      "scale_keys": [
+        "11_qids__q11_o0",
+        "11_qids__q11_o1",
+        "11_qids__q11_o2",
+        "11_qids__q11_o3"
+      ],
+      "scales": [
+        "Je considère que j'ai autant de valeur que les autres et que je suis aussi méritant(e) que les autres.",
+        "Je me critique plus que d’habitude.",
+        "Je crois fortement que je cause des problèmes aux autres.",
+        "Je pense presque tout le temps à mes petits et mes gros défauts."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_12",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q12",
+      "label": "12. Idées de mort ou de suicide :",
+      "scale_keys": [
+        "11_qids__q12_o0",
+        "11_qids__q12_o1",
+        "11_qids__q12_o2",
+        "11_qids__q12_o3"
+      ],
+      "scales": [
+        "Je ne pense pas au suicide ni à la mort.",
+        "Je pense que la vie est sans intérêt ou je me demande si elle vaut la peine d'être vécue.",
+        "Je pense au suicide ou à la mort plusieurs fois par semaine pendant plusieurs minutes.",
+        "Je pense au suicide ou à la mort plusieurs fois par jours en détail, j’ai envisagé le suicide de manière précise ou j’ai réellement tenté de mettre fin à mes jours."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_13",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q13",
+      "label": "13. Enthousiasme général :",
+      "scale_keys": [
+        "11_qids__q13_o0",
+        "11_qids__q13_o1",
+        "11_qids__q13_o2",
+        "11_qids__q13_o3"
+      ],
+      "scales": [
+        "Il n’y pas de changement par rapport à d’habitude dans la manière dont je m’intéresse aux gens ou à mes activités.",
+        "Je me rends compte que je m’intéresse moins aux gens et à mes activités.",
+        "Je me rends compte que je n’ai d’intérêt que pour une ou deux des activités que j'avais auparavant.",
+        "Je n’ai pratiquement plus d'intérêt pour les activités que j'avais auparavant."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_14",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q14",
+      "label": "14. Énergie :",
+      "scale_keys": [
+        "11_qids__q14_o0",
+        "11_qids__q14_o1",
+        "11_qids__q14_o2",
+        "11_qids__q14_o3"
+      ],
+      "scales": [
+        "J'ai autant d'énergie que d'habitude.",
+        "Je me fatigue plus facilement que d’habitude.",
+        "Je dois faire un gros effort pour commencer ou terminer mes activités quotidiennes (par exemple, faire les courses, les devoirs, la cuisine ou aller au travail).",
+        "Je ne peux vraiment pas faire mes activités quotidiennes parce que je n’ai simplement plus d’énergie."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_15",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q15",
+      "label": "15. Impression de ralentissement :",
+      "scale_keys": [
+        "11_qids__q15_o0",
+        "11_qids__q15_o1",
+        "11_qids__q15_o2",
+        "11_qids__q15_o3"
+      ],
+      "scales": [
+        "Je pense, je parle et je bouge aussi vite que d’habitude.",
+        "Je trouve que je réfléchis plus lentement ou que ma voix est étouffée ou monocorde.",
+        "Il me faut plusieurs secondes pour répondre à la plupart des questions et je suis sûr(e) que je réfléchis plus lentement.",
+        "Je suis souvent incapable de répondre aux questions si je ne fais pas de gros efforts."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "qids_16",
+      "page": 17,
+      "type": "radio",
+      "label_key": "11_qids__q16",
+      "label": "16. Impression d'agitation :",
+      "scale_keys": [
+        "11_qids__q16_o0",
+        "11_qids__q16_o1",
+        "11_qids__q16_o2",
+        "11_qids__q16_o3"
+      ],
+      "scales": [
+        "Je ne me sens pas agité(e).",
+        "Je suis souvent agité(e), je me tords les mains ou j’ai besoin de changer de position quand je suis assis(e).",
+        "J'éprouve le besoin soudain de bouger et je suis plutôt agité(e).",
+        "Par moments, je suis incapable de rester assis(e) et j’ai besoin de faire les cent pas."
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "scale_id": "06_meq_horne_ostberg",
+  "source_pages": [
+    8,
+    9,
+    10
+  ],
+  "title_key": "06_meq__title",
+  "title": "Questionnaire de typologie circadienne de Horne & Ostberg",
+  "instruction_key": "06_meq__instr",
+  "instruction": "Répondez à chaque question aussi sincèrement que possible. Vos réponses et les résultats de ce questionnaire resteront confidentiels. Pour les questions à choix multiples, mettez une croix devant une seule réponse. Pour les échelles, placez une croix au point approprié.",
+  "scoring": {
+    "type": "sum",
+    "min": 16,
+    "max": 86,
+    "thresholds": [
+      {
+        "min": 70,
+        "max": 86,
+        "label_key": "06_meq__cat1",
+        "label": "[06_meq__cat1]"
+      },
+      {
+        "min": 59,
+        "max": 69,
+        "label_key": "06_meq__cat2",
+        "label": "[06_meq__cat2]"
+      },
+      {
+        "min": 42,
+        "max": 58,
+        "label_key": "06_meq__cat3",
+        "label": "[06_meq__cat3]"
+      },
+      {
+        "min": 31,
+        "max": 41,
+        "label_key": "06_meq__cat4",
+        "label": "[06_meq__cat4]"
+      },
+      {
+        "min": 16,
+        "max": 30,
+        "label_key": "06_meq__cat5",
+        "label": "[06_meq__cat5]"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "meq_1",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q1",
+      "label": "1. Si vous viviez à votre rythme (celui qui vous plaît le plus), à quelle heure vous lèveriez-vous étant entièrement libre d’organiser votre journée ?",
+      "scale_keys": [
+        "06_meq__q1_o1",
+        "06_meq__q1_o2",
+        "06_meq__q1_o3",
+        "06_meq__q1_o4",
+        "06_meq__q1_o5"
+      ],
+      "scales": [
+        "05h00 - 06h30",
+        "06h30 - 07h45",
+        "07h45 - 09h45",
+        "09h45 - 11h00",
+        "11h00 - 12h00"
+      ],
+      "values": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_2",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q2",
+      "label": "2. Si vous viviez à votre rythme (celui qui vous plaît le plus), à quelle heure vous mettriez-vous au lit étant entièrement libre d’organiser votre journée ?",
+      "scale_keys": [
+        "06_meq__q2_o1",
+        "06_meq__q2_o2",
+        "06_meq__q2_o3",
+        "06_meq__q2_o4",
+        "06_meq__q2_o5"
+      ],
+      "scales": [
+        "20h00 - 21h00",
+        "21h00 - 22h15",
+        "22h15 - 00h30",
+        "00h30 - 01h45",
+        "01h45 - 03h00"
+      ],
+      "values": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_3",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q3",
+      "label": "3. Si vous deviez vous lever à une heure précise, le réveil vous est-il indispensable ?",
+      "scale_keys": [
+        "06_meq__q3_o1",
+        "06_meq__q3_o2",
+        "06_meq__q3_o3",
+        "06_meq__q3_o4"
+      ],
+      "scales": [
+        "pas du tout",
+        "peu",
+        "assez",
+        "beaucoup"
+      ],
+      "values": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_4",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q4",
+      "label": "4. Dans des conditions adéquates (environnement favorable, sans contraintes particulières, etc…) comment éprouvez-vous le lever du matin ?",
+      "scale_keys": [
+        "06_meq__q4_o1",
+        "06_meq__q4_o2",
+        "06_meq__q4_o3",
+        "06_meq__q4_o4"
+      ],
+      "scales": [
+        "pas facile du tout",
+        "pas très facile",
+        "assez facile",
+        "très facile"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "meq_5",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q5",
+      "label": "5. Comment vous sentez-vous durant la demi-heure qui suit votre réveil du matin ?",
+      "scale_keys": [
+        "06_meq__q5_o1",
+        "06_meq__q5_o2",
+        "06_meq__q5_o3",
+        "06_meq__q5_o4"
+      ],
+      "scales": [
+        "pas du tout éveillé",
+        "peu éveillé",
+        "relativement éveillé",
+        "très éveillé"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "meq_6",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q6",
+      "label": "6. Quel est votre appétit durant la demi-heure qui suit votre réveil du matin ?",
+      "scale_keys": [
+        "06_meq__q6_o1",
+        "06_meq__q6_o2",
+        "06_meq__q6_o3",
+        "06_meq__q6_o4"
+      ],
+      "scales": [
+        "pas bon du tout",
+        "pas bon",
+        "assez bon",
+        "très bon"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "meq_7",
+      "page": 8,
+      "type": "radio",
+      "label_key": "06_meq__q7",
+      "label": "7. Comment vous sentez-vous durant la demi-heure qui suit votre réveil du matin ?",
+      "scale_keys": [
+        "06_meq__q7_o1",
+        "06_meq__q7_o2",
+        "06_meq__q7_o3",
+        "06_meq__q7_o4"
+      ],
+      "scales": [
+        "très fatigué",
+        "relativement fatigué",
+        "relativement en forme",
+        "très en forme"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "meq_8",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q8",
+      "label": "8. Quand vous n’avez pas d’obligations le lendemain, à quelle heure vous couchez-vous par rapport à votre heure habituelle de coucher ?",
+      "scale_keys": [
+        "06_meq__q8_o1",
+        "06_meq__q8_o2",
+        "06_meq__q8_o3",
+        "06_meq__q8_o4"
+      ],
+      "scales": [
+        "rarement ou jamais plus tard",
+        "moins d'1 heure plus tard",
+        "1 à 2 heures plus tard",
+        "plus de 2 heures plus tard"
+      ],
+      "values": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_9",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q9",
+      "label": "9. Vous avez décidé de faire un sport. Un ami vous suggère de faire des séances d’une heure et ceci deux fois par semaine. Le meilleur moment pour lui est de 7 à 8 heures du matin. Ne considérant que le rythme qui vous convient le mieux, dans quelle forme penseriez-vous être ?",
+      "scale_keys": [
+        "06_meq__q9_o1",
+        "06_meq__q9_o2",
+        "06_meq__q9_o3",
+        "06_meq__q9_o4"
+      ],
+      "scales": [
+        "bonne forme",
+        "forme raisonnable",
+        "vous trouvez cela difficile",
+        "vous trouvez cela très difficile"
+      ],
+      "values": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_10",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q10",
+      "label": "10. A quel moment de la soirée vous sentez-vous fatigué au point de vous endormir ?",
+      "scale_keys": [
+        "06_meq__q10_o1",
+        "06_meq__q10_o2",
+        "06_meq__q10_o3",
+        "06_meq__q10_o4",
+        "06_meq__q10_o5"
+      ],
+      "scales": [
+        "20h00 - 21h00",
+        "21h00 - 22h15",
+        "22h15 - 00h45",
+        "00h45 - 02h00",
+        "02h00 - 03h00"
+      ],
+      "values": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_11",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q11",
+      "label": "11. Vous souhaitez être au meilleur de votre forme pour un examen qui vous demande un effort intellectuel considérable durant deux heures. Vous êtes entièrement libre de le passer quand vous le souhaitez, quelle est l’heure que vous choisirez ?",
+      "scale_keys": [
+        "06_meq__q11_o1",
+        "06_meq__q11_o2",
+        "06_meq__q11_o3",
+        "06_meq__q11_o4"
+      ],
+      "scales": [
+        "de 8 à 10 heures",
+        "de 11 à 13 heures",
+        "de 15 à 17 heures",
+        "de 19 à 21 heures"
+      ],
+      "values": [
+        6,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "meq_12",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q12",
+      "label": "12. Si vous alliez au lit à 23 heures, à quel niveau de fatigue en êtes-vous ?",
+      "scale_keys": [
+        "06_meq__q12_o1",
+        "06_meq__q12_o2",
+        "06_meq__q12_o3",
+        "06_meq__q12_o4"
+      ],
+      "scales": [
+        "pas du tout fatigué",
+        "un peu fatigué",
+        "relativement fatigué",
+        "très fatigué"
+      ],
+      "values": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "meq_13",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q13",
+      "label": "13. Pour une raison quelconque, vous vous couchez quelques heures plus tard que d’habitude, mais vous n’êtes pas obligé de vous lever à une heure précise le lendemain. Laquelle des propositions suivantes choisirez-vous ?",
+      "scale_keys": [
+        "06_meq__q13_o1",
+        "06_meq__q13_o2",
+        "06_meq__q13_o3",
+        "06_meq__q13_o4"
+      ],
+      "scales": [
+        "vous vous réveillez comme d'habitude et vous ne vous rendormez plus",
+        "vous vous levez comme d'habitude mais vous vous recouchez par la suite",
+        "vous vous réveillez comme d'habitude mais vous vous rendormez",
+        "vous vous réveillez plus tard que d'habitude"
+      ],
+      "values": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_14",
+      "page": 9,
+      "type": "radio",
+      "label_key": "06_meq__q14",
+      "label": "14. Pour effectuer une garde de nuit, vous êtes obligé d’être éveillé entre 4 et 6 heures du matin. Vous n’avez pas d’obligations le lendemain. Laquelle des propositions suivantes vous convient le mieux ?",
+      "scale_keys": [
+        "06_meq__q14_o1",
+        "06_meq__q14_o2",
+        "06_meq__q14_o3",
+        "06_meq__q14_o4"
+      ],
+      "scales": [
+        "vous n'irez au lit qu'une fois la garde terminée",
+        "vous faites une sieste avant et vous couchez après la garde",
+        "vous vous couchez avant et faites une sieste après la garde",
+        "vous dormez ce qu'il vous faut avant d'effectuer la garde et ne vous recouchez pas après"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "meq_15",
+      "page": 10,
+      "type": "radio",
+      "label_key": "06_meq__q15",
+      "label": "15. Vous devez faire deux heures de travail physique intense, mais vous êtes entièrement libre d’organiser votre journée. Laquelle des périodes suivantes choisirez-vous ?",
+      "scale_keys": [
+        "06_meq__q15_o1",
+        "06_meq__q15_o2",
+        "06_meq__q15_o3",
+        "06_meq__q15_o4"
+      ],
+      "scales": [
+        "de 8 à 10 heures",
+        "de 11 à 13 heures",
+        "de 15 à 17 heures",
+        "de 19 à 21 heures"
+      ],
+      "values": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_16",
+      "page": 10,
+      "type": "radio",
+      "label_key": "06_meq__q16",
+      "label": "16. Vous avez décidé de faire un sport. Un ami vous suggère de faire des séances d’1 heure et ceci 2 fois par semaine. Le meilleur moment pour lui est de 22 à 23 heures. Ne considérant que le rythme qui vous convient le mieux, dans quelle forme penseriez-vous être ?",
+      "scale_keys": [
+        "06_meq__q16_o1",
+        "06_meq__q16_o2",
+        "06_meq__q16_o3",
+        "06_meq__q16_o4"
+      ],
+      "scales": [
+        "bonne forme",
+        "forme raisonnable",
+        "vous trouvez cela difficile",
+        "vous trouvez cela très difficile"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "meq_17",
+      "page": 10,
+      "type": "radio",
+      "label_key": "06_meq__q17",
+      "label": "17. Supposez que vous pouvez choisir les horaires de votre travail. Admettons que vous travaillez 5 heures par jour et que votre travail est intéressant et bien payé. Quelle séquence de 5 heures consécutives choisirez-vous ?",
+      "scale_keys": [
+        "06_meq__q17_o1",
+        "06_meq__q17_o2",
+        "06_meq__q17_o3",
+        "06_meq__q17_o4",
+        "06_meq__q17_o5"
+      ],
+      "scales": [
+        "04h00 - 09h00",
+        "08h00 - 13h00",
+        "09h00 - 14h00",
+        "14h00 - 19h00",
+        "17h00 - 22h00"
+      ],
+      "values": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_18",
+      "page": 10,
+      "type": "radio",
+      "label_key": "06_meq__q18",
+      "label": "18. A quelle heure de la journée vous sentez-vous dans votre meilleure forme ?",
+      "scale_keys": [
+        "06_meq__q18_o1",
+        "06_meq__q18_o2",
+        "06_meq__q18_o3",
+        "06_meq__q18_o4",
+        "06_meq__q18_o5"
+      ],
+      "scales": [
+        "05h00 - 08h00",
+        "08h00 - 10h00",
+        "10h00 - 17h00",
+        "17h00 - 22h00",
+        "22h00 - 05h00"
+      ],
+      "values": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "meq_19",
+      "page": 10,
+      "type": "radio",
+      "label_key": "06_meq__q19",
+      "label": "19. On dit parfois que quelqu'un est un \"sujet du matin\" ou un \"sujet du soir\". Vous considérez-vous comme celui du matin ou du soir ?",
+      "scale_keys": [
+        "06_meq__q19_o1",
+        "06_meq__q19_o2",
+        "06_meq__q19_o3",
+        "06_meq__q19_o4"
+      ],
+      "scales": [
+        "tout à fait un sujet du matin",
+        "plutôt un sujet du matin",
+        "plutôt un sujet du soir",
+        "tout à fait un sujet du soir"
+      ],
+      "values": [
+        6,
+        4,
+        2,
+        0
+      ]
+    }
+  ]
+}

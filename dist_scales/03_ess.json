@@ -1,0 +1,82 @@
+{
+  "scale_id": "03_ess",
+  "source_pages": [
+    5
+  ],
+  "title_key": "03_ess__title",
+  "title": "Echelle de somnolence d’Epworth (ESS)",
+  "instruction_key": "03_ess__instr",
+  "instruction": "Consigne de passation : Afin de pouvoir mesurer chez vous une éventuelle somnolence dans la journée, voici quelques situations relativement usuelles, où nous vous demandons d'évaluer le risque de vous assoupir. Si vous n'avez pas été récemment dans l'une de ces situations, essayez d'imaginer comment cette situation pourrait vous affecter. Pour répondre, utilisez l'échelle suivante en entourant le chiffre le plus approprié pour chaque situation : 0 = aucune chance de somnoler ou de s’endormir ; 1 = faible chance de s'endormir ; 2 = chance moyenne de s'endormir ; 3 = forte chance de s'endormir",
+  "scoring": {
+    "type": "sum",
+    "min": 0,
+    "max": 24
+  },
+  "items": [
+    {
+      "id": "ess_matrix",
+      "page": 5,
+      "type": "matrix_radio",
+      "col_keys": [
+        "03_ess__opt0",
+        "03_ess__opt1",
+        "03_ess__opt2",
+        "03_ess__opt3"
+      ],
+      "cols": [
+        "0 = aucune chance de somnoler ou de s’endormir",
+        "1 = faible chance de s'endormir",
+        "2 = chance moyenne de s'endormir",
+        "3 = forte chance de s'endormir"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "id": "ess_1",
+          "label_key": "03_ess__q1",
+          "label": "Assis en train de lire"
+        },
+        {
+          "id": "ess_2",
+          "label_key": "03_ess__q2",
+          "label": "En train de regarder la télévision"
+        },
+        {
+          "id": "ess_3",
+          "label_key": "03_ess__q3",
+          "label": "Assis, inactif dans un lieu public (cinéma, théâtre, réunion)"
+        },
+        {
+          "id": "ess_4",
+          "label_key": "03_ess__q4",
+          "label": "Comme passager d'une voiture (ou transport en commun) roulant sans arrêt pendant une heure"
+        },
+        {
+          "id": "ess_5",
+          "label_key": "03_ess__q5",
+          "label": "Allongé l'après-midi lorsque les circonstances le permettent"
+        },
+        {
+          "id": "ess_6",
+          "label_key": "03_ess__q6",
+          "label": "Étant assis en parlant avec quelqu'un"
+        },
+        {
+          "id": "ess_7",
+          "label_key": "03_ess__q7",
+          "label": "Assis au calme après un déjeuner sans alcool"
+        },
+        {
+          "id": "ess_8",
+          "label_key": "03_ess__q8",
+          "label": "Dans une voiture immobilisée depuis quelques minutes"
+        }
+      ]
+    }
+  ]
+}

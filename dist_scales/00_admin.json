@@ -1,0 +1,60 @@
+{
+  "scale_id": "00_admin",
+  "source_pages": [
+    1
+  ],
+  "title_key": "00_admin__title",
+  "title": "Groupe TCCi - POST groupe médical",
+  "items": [
+    {
+      "id": "admin_nom",
+      "page": 1,
+      "type": "text",
+      "label_key": "00_admin__nom",
+      "label": "NOM :"
+    },
+    {
+      "id": "admin_date",
+      "page": 1,
+      "type": "date",
+      "label_key": "00_admin__date",
+      "label": "DATE :"
+    },
+    {
+      "id": "admin_traitements",
+      "page": 1,
+      "type": "textarea",
+      "label_key": "00_admin__traitements",
+      "label": "Veuillez SVP indiquer vos traitements actuels :"
+    },
+    {
+      "id": "admin_seances",
+      "page": 1,
+      "type": "checkboxes",
+      "label_key": "00_admin__seances_q",
+      "label": "Veuillez SVP indiquer les séances du groupe auxquelles vous avez participé :",
+      "options": [
+        {
+          "v": 1,
+          "label_key": "00_admin__seance_1",
+          "label": "J’ai participé à la séance 1"
+        },
+        {
+          "v": 2,
+          "label_key": "00_admin__seance_2",
+          "label": "J’ai participé à la séance 2"
+        },
+        {
+          "v": 3,
+          "label_key": "00_admin__seance_3",
+          "label": "J’ai participé à la séance 3"
+        },
+        {
+          "v": 4,
+          "label_key": "00_admin__seance_4",
+          "label": "J’ai participé à la séance 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "scale_id": "15_erq",
+  "source_pages": [
+    24
+  ],
+  "title_key": "15_erq__title",
+  "title": "Emotion Regulation Questionnaire (ERQ)",
+  "instruction_key": "15_erq__instr",
+  "instruction": "Chacun d'entre nous exprime différemment ce qu'il ressent. Pour chacune des propositions suivantes, ENTOUREZ la réponse qui correspond le plus à ce que vous pensez faire. Le chiffre 1 signifie que vous n'êtes pas du tout d'accord avec la proposition. Le chiffre 7 signifie que vous êtes tout à fait d'accord avec la proposition. Entre les 2, vous avez la possibilité de choisir une réponse plus nuancée. EN GENERAL...",
+  "scoring": {
+    "type": "subscales_mean",
+    "subscales": {
+      "cognitive_reappraisal": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "expressive_suppression": [
+        2,
+        4,
+        6,
+        9
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "erq_1",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q1",
+      "label": "1. Lorsque je veux ressentir davantage d'émotions positives (comme la joie ou l'amusement), je m'arrange pour modifier ce à quoi je suis en train de penser.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_2",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q2",
+      "label": "2. Je garde mes émotions pour moi.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_3",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q3",
+      "label": "3. Lorsque je veux ressentir moins d'émotions négatives (comme la tristesse ou la colère), je m'arrange pour modifier ce à quoi je suis en train de penser.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_4",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q4",
+      "label": "4. Quand je ressens des émotions positives, je fais attention de ne pas les exprimer.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_5",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q5",
+      "label": "5. Lorsque je suis confronté(e) à une situation stressante, je fais en sorte d'y penser de manière à ce que cela m'aide à rester calme.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_6",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q6",
+      "label": "6. Je contrôle mes émotions en ne les exprimant pas.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_7",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q7",
+      "label": "7. Lorsque je veux ressentir davantage d'émotions positives, je change ma façon de voir la situation.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_8",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q8",
+      "label": "8. Je contrôle mes émotions en changeant ma façon de voir la situation dans laquelle je suis.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_9",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q9",
+      "label": "9. Lorsque je ressens des émotions négatives, je fais en sorte de ne pas les exprimer.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    },
+    {
+      "id": "erq_10",
+      "page": 24,
+      "type": "radio",
+      "label_key": "15_erq__q10",
+      "label": "10. Quand je veux ressentir moins d'émotions négatives, je change ma façon de voir la situation.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scale_keys": [
+        "15_erq__c1",
+        "15_erq__c2",
+        "15_erq__c3",
+        "15_erq__c4",
+        "15_erq__c5",
+        "15_erq__c6",
+        "15_erq__c7"
+      ],
+      "scales": [
+        "1 (Pas du tout d'accord)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (Tout à fait d'accord)"
+      ]
+    }
+  ]
+}

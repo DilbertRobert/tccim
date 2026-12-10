@@ -1,0 +1,444 @@
+{
+  "scale_id": "16_ztpi",
+  "source_pages": [
+    25,
+    26
+  ],
+  "title_key": "16_ztpi__title",
+  "title": "The Zimbardo Time Perspective Inventory (ZTPI)",
+  "instruction_key": "16_ztpi__instr",
+  "instruction": "Pour chacune des propositions suivantes, veuillez indiquer à quel point elle est caractéristique de vous, de 1 = pas du tout caractéristique de moi à 5 = tout à fait caractéristique de moi.",
+  "scoring": {
+    "type": "subscales_mean_with_reverse",
+    "reversed_items": [
+      9,
+      24,
+      25,
+      41,
+      56
+    ],
+    "scale_min": 1,
+    "scale_max": 5,
+    "subscales": {
+      "past_negative": [
+        4,
+        5,
+        16,
+        22,
+        27,
+        33,
+        34,
+        36,
+        50,
+        54
+      ],
+      "present_hedonistic": [
+        1,
+        8,
+        12,
+        17,
+        19,
+        23,
+        26,
+        28,
+        31,
+        32,
+        42,
+        44,
+        46,
+        48,
+        55
+      ],
+      "future": [
+        6,
+        9,
+        10,
+        13,
+        18,
+        21,
+        24,
+        30,
+        40,
+        43,
+        45,
+        51,
+        56
+      ],
+      "past_positive": [
+        2,
+        7,
+        11,
+        15,
+        20,
+        25,
+        29,
+        41,
+        49
+      ],
+      "present_fatalistic": [
+        3,
+        14,
+        35,
+        37,
+        38,
+        39,
+        47,
+        52,
+        53
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "ztpi_matrix",
+      "type": "matrix_radio",
+      "col_keys": [
+        "16_ztpi__c1",
+        "16_ztpi__c2",
+        "16_ztpi__c3",
+        "16_ztpi__c4",
+        "16_ztpi__c5"
+      ],
+      "cols": [
+        "1 (pas du tout caractéristique de moi)",
+        "2",
+        "3",
+        "4",
+        "5 (tout à fait caractéristique de moi)"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rows": [
+        {
+          "id": "ztpi_1",
+          "page": 25,
+          "label_key": "16_ztpi__q1",
+          "label": "Je crois que se retrouver avec des amis pour faire la fête est l’un des plaisirs important de la vie."
+        },
+        {
+          "id": "ztpi_2",
+          "page": 25,
+          "label_key": "16_ztpi__q2",
+          "label": "Les images, les odeurs et les sons familiers de mon enfance me rappellent souvent des souvenirs merveilleux."
+        },
+        {
+          "id": "ztpi_3",
+          "page": 25,
+          "label_key": "16_ztpi__q3",
+          "label": "Le destin détermine beaucoup de choses dans ma vie."
+        },
+        {
+          "id": "ztpi_4",
+          "page": 25,
+          "label_key": "16_ztpi__q4",
+          "label": "Je pense souvent à ce que j’aurais dû faire autrement dans ma vie."
+        },
+        {
+          "id": "ztpi_5",
+          "page": 25,
+          "label_key": "16_ztpi__q5",
+          "label": "Mes décisions sont principalement influencées par les événements et les gens autour de moi."
+        },
+        {
+          "id": "ztpi_6",
+          "page": 25,
+          "label_key": "16_ztpi__q6",
+          "label": "Je crois que la journée d’une personne doit être planifiée à l’avance chaque matin."
+        },
+        {
+          "id": "ztpi_7",
+          "page": 25,
+          "label_key": "16_ztpi__q7",
+          "label": "Le fait de penser à mon passé me donne du plaisir."
+        },
+        {
+          "id": "ztpi_8",
+          "page": 25,
+          "label_key": "16_ztpi__q8",
+          "label": "Je fais les choses de manière impulsive."
+        },
+        {
+          "id": "ztpi_9",
+          "page": 25,
+          "label_key": "16_ztpi__q9",
+          "label": "Si les choses ne sont pas faites à temps, je ne m’en préoccupe pas."
+        },
+        {
+          "id": "ztpi_10",
+          "page": 25,
+          "label_key": "16_ztpi__q10",
+          "label": "Quand je dois réaliser quelque chose, je me fixe des buts et j’envisage les moyens précis pour les atteindre."
+        },
+        {
+          "id": "ztpi_11",
+          "page": 25,
+          "label_key": "16_ztpi__q11",
+          "label": "Tout compte fait, il y a beaucoup plus de bonnes choses à se souvenir dans mon passé que de mauvaises."
+        },
+        {
+          "id": "ztpi_12",
+          "page": 25,
+          "label_key": "16_ztpi__q12",
+          "label": "Quand j’écoute ma musique préférée, je perds souvent toute notion du temps."
+        },
+        {
+          "id": "ztpi_13",
+          "page": 25,
+          "label_key": "16_ztpi__q13",
+          "label": "Avant de se donner du bon temps le soir, mieux vaut penser à ce qu’ilyaàfaire pour le lendemain."
+        },
+        {
+          "id": "ztpi_14",
+          "page": 25,
+          "label_key": "16_ztpi__q14",
+          "label": "Puisque ce qui doit arriver arrivera, peut importe vraiment ce que je fais."
+        },
+        {
+          "id": "ztpi_15",
+          "page": 25,
+          "label_key": "16_ztpi__q15",
+          "label": "Les expériences douloureuses du passé me reviennent en permanence à l’esprit."
+        },
+        {
+          "id": "ztpi_16",
+          "page": 25,
+          "label_key": "16_ztpi__q16",
+          "label": "J’essaie de vivre ma vie aussi pleinement que possible, au jour le jour."
+        },
+        {
+          "id": "ztpi_17",
+          "page": 25,
+          "label_key": "16_ztpi__q17",
+          "label": "Cela me dérange d’être en retard à mes rendez-vous."
+        },
+        {
+          "id": "ztpi_18",
+          "page": 25,
+          "label_key": "16_ztpi__q18",
+          "label": "Mon idéal serait de vivre chaque jour comme si c’était le dernier de ma vie."
+        },
+        {
+          "id": "ztpi_19",
+          "page": 25,
+          "label_key": "16_ztpi__q19",
+          "label": "Les souvenirs heureux des bons moments me viennent facilement à l’esprit."
+        },
+        {
+          "id": "ztpi_20",
+          "page": 25,
+          "label_key": "16_ztpi__q20",
+          "label": "Je remplis mes obligations vis-à-vis de mes amis et des institutions en temps voulu."
+        },
+        {
+          "id": "ztpi_21",
+          "page": 25,
+          "label_key": "16_ztpi__q21",
+          "label": "J’ai eu ma dose de tromperies et de rejets dans le passé."
+        },
+        {
+          "id": "ztpi_22",
+          "page": 25,
+          "label_key": "16_ztpi__q22",
+          "label": "Je prends mes décisions selon l’inspiration du moment."
+        },
+        {
+          "id": "ztpi_23",
+          "page": 25,
+          "label_key": "16_ztpi__q23",
+          "label": "Je prends chaque jour comme il vient, plutôt que d’essayer de le prévoir."
+        },
+        {
+          "id": "ztpi_24",
+          "page": 25,
+          "label_key": "16_ztpi__q24",
+          "label": "Le passé comporte trop de souvenirs déplaisants auxquels je préfère ne pas penser."
+        },
+        {
+          "id": "ztpi_25",
+          "page": 25,
+          "label_key": "16_ztpi__q25",
+          "label": "C’est important de mettre de l’excitation dans ma vie."
+        },
+        {
+          "id": "ztpi_26",
+          "page": 25,
+          "label_key": "16_ztpi__q26",
+          "label": "J’ai fait des erreurs dans le passé que j’aimerais pouvoir réparer."
+        },
+        {
+          "id": "ztpi_27",
+          "page": 26,
+          "label_key": "16_ztpi__q27",
+          "label": "J’ai le sentiment qu’il est plus important de prendre plaisir à ce que l’on fait plutôt que de faire ce qu’il y a à faire à temps."
+        },
+        {
+          "id": "ztpi_28",
+          "page": 26,
+          "label_key": "16_ztpi__q28",
+          "label": "J’ai la nostalgie de mon enfance."
+        },
+        {
+          "id": "ztpi_29",
+          "page": 26,
+          "label_key": "16_ztpi__q29",
+          "label": "Avant de prendre une décision, je pèse le pour et le contre."
+        },
+        {
+          "id": "ztpi_30",
+          "page": 26,
+          "label_key": "16_ztpi__q30",
+          "label": "Prendre des risques empêche ma vie de devenir ennuyeuse."
+        },
+        {
+          "id": "ztpi_31",
+          "page": 26,
+          "label_key": "16_ztpi__q31",
+          "label": "Il est plus important pour moi d’apprécier le cours de la vie que de me concentrer seulement sur sa destination."
+        },
+        {
+          "id": "ztpi_32",
+          "page": 26,
+          "label_key": "16_ztpi__q32",
+          "label": "Les choses se passent rarement comme je l’avais prévu."
+        },
+        {
+          "id": "ztpi_33",
+          "page": 26,
+          "label_key": "16_ztpi__q33",
+          "label": "Il m’est difficile d’oublier des images désagréables de ma jeunesse."
+        },
+        {
+          "id": "ztpi_34",
+          "page": 26,
+          "label_key": "16_ztpi__q34",
+          "label": "Je n’ai plus aucun plaisir à faire des choses si je dois penser aux objectifs, aux conséquences et aux résultats."
+        },
+        {
+          "id": "ztpi_35",
+          "page": 26,
+          "label_key": "16_ztpi__q35",
+          "label": "Les choses changent tellement qu’il est impossible de prévoir l’avenir."
+        },
+        {
+          "id": "ztpi_36",
+          "page": 26,
+          "label_key": "16_ztpi__q36",
+          "label": "Mon parcours dans la vie est contrôlé par des forces que je ne peux pas influencer."
+        },
+        {
+          "id": "ztpi_37",
+          "page": 26,
+          "label_key": "16_ztpi__q37",
+          "label": "Se préoccuper de l’avenir n’a aucun sens, puisque de toute façon je ne peux rien y faire."
+        },
+        {
+          "id": "ztpi_38",
+          "page": 26,
+          "label_key": "16_ztpi__q38",
+          "label": "Je fais aboutir mes projets à temps, en progressant étape par étape."
+        },
+        {
+          "id": "ztpi_39",
+          "page": 26,
+          "label_key": "16_ztpi__q39",
+          "label": "Je n’écoute plus quand des membres de ma famille se mettent à parler de la façon dont les choses se passaient avant."
+        },
+        {
+          "id": "ztpi_40",
+          "page": 26,
+          "label_key": "16_ztpi__q40",
+          "label": "Je prends des risques pour mettre de l’excitation dans ma vie."
+        },
+        {
+          "id": "ztpi_41",
+          "page": 26,
+          "label_key": "16_ztpi__q41",
+          "label": "Je fais des listes de choses à faire."
+        },
+        {
+          "id": "ztpi_42",
+          "page": 26,
+          "label_key": "16_ztpi__q42",
+          "label": "J’écoute plus souvent mon cœur que ma tête."
+        },
+        {
+          "id": "ztpi_43",
+          "page": 26,
+          "label_key": "16_ztpi__q43",
+          "label": "Je suis capable de résister aux tentations quand je sais qu’il y a du travail à faire."
+        },
+        {
+          "id": "ztpi_44",
+          "page": 26,
+          "label_key": "16_ztpi__q44",
+          "label": "Je me trouve toujours entraîné par l’excitation du moment."
+        },
+        {
+          "id": "ztpi_45",
+          "page": 26,
+          "label_key": "16_ztpi__q45",
+          "label": "Aujourd’hui, la vie est trop compliquée ; j’aurais préféré la vie simple du passé."
+        },
+        {
+          "id": "ztpi_46",
+          "page": 26,
+          "label_key": "16_ztpi__q46",
+          "label": "Je préfère les amis qui sont spontanés à ceux qui sont prévisibles."
+        },
+        {
+          "id": "ztpi_47",
+          "page": 26,
+          "label_key": "16_ztpi__q47",
+          "label": "J’aime bien les traditions et les coutumes familiales qui sont régulièrement répétées."
+        },
+        {
+          "id": "ztpi_48",
+          "page": 26,
+          "label_key": "16_ztpi__q48",
+          "label": "Je pense aux mauvaises choses qui me sont arrivées dans le passé."
+        },
+        {
+          "id": "ztpi_49",
+          "page": 26,
+          "label_key": "16_ztpi__q49",
+          "label": "Je persiste à travailler à des activités difficiles et sans intérêt si elles m’aident à prendre de l’avance."
+        },
+        {
+          "id": "ztpi_50",
+          "page": 26,
+          "label_key": "16_ztpi__q50",
+          "label": "Je préfère dépenser ce que je gagne en me faisant plaisir aujourd’hui plutôt que d’épargner pour ma sécurité de demain."
+        },
+        {
+          "id": "ztpi_51",
+          "page": 26,
+          "label_key": "16_ztpi__q51",
+          "label": "Souvent, la chance rapporte plus que de travailler dur."
+        },
+        {
+          "id": "ztpi_52",
+          "page": 26,
+          "label_key": "16_ztpi__q52",
+          "label": "Je pense aux bonnes choses que j’ai ratées dans ma vie."
+        },
+        {
+          "id": "ztpi_53",
+          "page": 26,
+          "label_key": "16_ztpi__q53",
+          "label": "J’aime bien que les relations avec mes proches soient passionnées."
+        },
+        {
+          "id": "ztpi_54",
+          "page": 26,
+          "label_key": "16_ztpi__q54",
+          "label": "Il y aura toujours le temps pour que je rattrape mon travail."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "scale_id": "13_mathys_v2",
+  "source_pages": [
+    19,
+    20,
+    21
+  ],
+  "title_key": "13_mathys__title",
+  "title": "M.A.T.H.Y.S. V2",
+  "instruction_key": "13_mathys__instr",
+  "instruction": "Cette échelle a pour but d'évaluer votre état au cours de la dernière semaine. Pour chaque item, indiquez par un trait où vous pensez vous situer en fonction des deux propositions sachant que le centre de la ligne représente votre état habituel.",
+  "scoring": {
+    "type": "bipolar_0_10",
+    "reversed_items": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      18
+    ]
+  },
+  "items": [
+    {
+      "id": "mathys_1",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_1",
+      "left": "Je suis moins sensible que d’habitude aux couleurs",
+      "right_key": "13_mathys__right_1",
+      "right": "Je suis plus sensible que d’habitude aux couleurs"
+    },
+    {
+      "id": "mathys_2",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_2",
+      "left": "Je manque de tonus",
+      "right_key": "13_mathys__right_2",
+      "right": "J’ai une tension interne importante"
+    },
+    {
+      "id": "mathys_3",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_3",
+      "left": "J'ai l'impression d'être anesthésié(e) sur le plan des émotions",
+      "right_key": "13_mathys__right_3",
+      "right": "J'ai parfois le sentiment de perdre le contrôle de mes émotions"
+    },
+    {
+      "id": "mathys_4",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_4",
+      "left": "Je suis replié(e) sur moi",
+      "right_key": "13_mathys__right_4",
+      "right": "Je suis extraverti(e)"
+    },
+    {
+      "id": "mathys_5",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_5",
+      "left": "Je suis facilement distrait(e), la moindre chose attire mon attention",
+      "right_key": "13_mathys__right_5",
+      "right": "J’ai une fatigue attentionnelle et j’ai du mal à soutenir mon attention"
+    },
+    {
+      "id": "mathys_6",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_6",
+      "left": "Je suis plus sensible que d’habitude au toucher",
+      "right_key": "13_mathys__right_6",
+      "right": "Je suis moins sensible que d’habitude au toucher"
+    },
+    {
+      "id": "mathys_7",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_7",
+      "left": "J’ai l’impression que mon humeur varie beaucoup en fonction de mon environnement",
+      "right_key": "13_mathys__right_7",
+      "right": "Mon humeur est monotone et peu changeante"
+    },
+    {
+      "id": "mathys_8",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_8",
+      "left": "Je suis particulièrement sensible à la musique",
+      "right_key": "13_mathys__right_8",
+      "right": "Je suis plus indifférent que d'habitude à la musique"
+    },
+    {
+      "id": "mathys_9",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_9",
+      "left": "Mon cerveau ne s’arrête jamais",
+      "right_key": "13_mathys__right_9",
+      "right": "Mon cerveau fonctionne au ralenti"
+    },
+    {
+      "id": "mathys_10",
+      "page": 19,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_10",
+      "left": "Je suis plus réactif (ve) à mon environnement",
+      "right_key": "13_mathys__right_10",
+      "right": "Je suis moins réactif (ve) à mon environnement"
+    },
+    {
+      "id": "mathys_11",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_11",
+      "left": "Je me sens sans énergie",
+      "right_key": "13_mathys__right_11",
+      "right": "J’ai le sentiment d’avoir une grande énergie"
+    },
+    {
+      "id": "mathys_12",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_12",
+      "left": "J’ai le sentiment que mes pensées sont ralenties",
+      "right_key": "13_mathys__right_12",
+      "right": "J’ai le sentiment que mes idées défilent dans ma tête"
+    },
+    {
+      "id": "mathys_13",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_13",
+      "left": "Je trouve la nourriture sans goût",
+      "right_key": "13_mathys__right_13",
+      "right": "Je recherche les plaisirs gastronomiques car j'en apprécie davantage les saveurs"
+    },
+    {
+      "id": "mathys_14",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_14",
+      "left": "J’ai moins envie de communiquer avec les autres",
+      "right_key": "13_mathys__right_14",
+      "right": "J'ai plus envie de communiquer avec les autres"
+    },
+    {
+      "id": "mathys_15",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_15",
+      "left": "Je manque de motivation pour aller de l'avant",
+      "right_key": "13_mathys__right_15",
+      "right": "Je multiplie les projets nouveaux"
+    },
+    {
+      "id": "mathys_16",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_16",
+      "left": "Ma perte d’intérêt pour mon environnement m’empêche de gérer le quotidien.",
+      "right_key": "13_mathys__right_16",
+      "right": "J’ai envie de faire plus de choses que d’habitude"
+    },
+    {
+      "id": "mathys_17",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_17",
+      "left": "Je prends les décisions de manière plus rapide que d’habitude.",
+      "right_key": "13_mathys__right_17",
+      "right": "J’ai plus de difficultés que d’habitude à prendre des décisions"
+    },
+    {
+      "id": "mathys_18",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_18",
+      "left": "Je ressens les émotions de manière très intense.",
+      "right_key": "13_mathys__right_18",
+      "right": "Mes émotions sont atténuées"
+    },
+    {
+      "id": "mathys_19",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_19",
+      "left": "Je suis ralenti(e) dans mes mouvements.",
+      "right_key": "13_mathys__right_19",
+      "right": "Je suis physiquement agité(e)"
+    },
+    {
+      "id": "mathys_20",
+      "page": 20,
+      "type": "bipolar",
+      "left_key": "13_mathys__left_20",
+      "left": "J’ai l’impression d'être moins sensible aux odeurs que d’habitude.",
+      "right_key": "13_mathys__right_20",
+      "right": "J’ai l’impression d’être plus sensible aux odeurs que d’habitude"
+    },
+    {
+      "id": "mathys_emotions_matrix",
+      "page": 21,
+      "type": "matrix_radio",
+      "label_key": "13_mathys__emo_instr",
+      "label": "Au cours de cette même période, précisez quels types d’émotion vous avez ressentis, en précisant leur fréquence :",
+      "col_keys": [
+        "13_mathys__e0",
+        "13_mathys__e1",
+        "13_mathys__e2",
+        "13_mathys__e3",
+        "13_mathys__e4"
+      ],
+      "cols": [
+        "Jamais",
+        "Occasionnellement",
+        "Souvent",
+        "Très souvent",
+        "Constamment"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rows": [
+        {
+          "id": "mathys_emo_1",
+          "label_key": "13_mathys__emo1",
+          "label": "Tristesse"
+        },
+        {
+          "id": "mathys_emo_2",
+          "label_key": "13_mathys__emo2",
+          "label": "Joie"
+        },
+        {
+          "id": "mathys_emo_3",
+          "label_key": "13_mathys__emo3",
+          "label": "Irritabilité"
+        },
+        {
+          "id": "mathys_emo_4",
+          "label_key": "13_mathys__emo4",
+          "label": "Panique"
+        },
+        {
+          "id": "mathys_emo_5",
+          "label_key": "13_mathys__emo5",
+          "label": "Anxiété"
+        },
+        {
+          "id": "mathys_emo_6",
+          "label_key": "13_mathys__emo6",
+          "label": "Colère"
+        },
+        {
+          "id": "mathys_emo_7",
+          "label_key": "13_mathys__emo7",
+          "label": "Exaltation"
+        }
+      ]
+    }
+  ]
+}

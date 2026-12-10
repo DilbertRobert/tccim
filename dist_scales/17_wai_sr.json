@@ -1,0 +1,135 @@
+{
+  "scale_id": "17_wai_sr",
+  "source_pages": [
+    27
+  ],
+  "title_key": "17_wai__title",
+  "title": "Working Alliance Inventory (WAI-SR)",
+  "instruction_key": "17_wai__instr",
+  "instruction": "Ci-dessous vous trouverez une liste d’affirmations et de questions sur le vécu que les patients peuvent avoir vis-à-vis de leur thérapeute ou de leur prise en charge. Certaines propositions font directement référence à vos thérapeutes (sous la forme d’un espace souligné ______). En lisant ces propositions, remplacez le nom de vos thérapeutes à la place de l’espace souligné ______ dans le texte. Pensez au vécu de votre prise en charge, et décidez quelle catégorie décrit le mieux votre vécu personnel. IMPORTANT : Prenez le temps nécessaire pour considérer attentivement chaque question",
+  "scoring": {
+    "type": "subscales_sum",
+    "subscales": {
+      "goal": [
+        4,
+        6,
+        8,
+        11
+      ],
+      "task": [
+        1,
+        2,
+        10,
+        12
+      ],
+      "bond": [
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "wai_matrix",
+      "page": 27,
+      "type": "matrix_radio",
+      "col_keys": [
+        "17_wai__c1",
+        "17_wai__c2",
+        "17_wai__c3",
+        "17_wai__c4",
+        "17_wai__c5"
+      ],
+      "cols": [
+        "1 Rarement",
+        "2 Parfois",
+        "3 Assez souvent",
+        "4 Très souvent",
+        "5 Toujours"
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rows": [
+        {
+          "id": "wai_1",
+          "page": 27,
+          "label_key": "17_wai__q1",
+          "label": "A la suite de ces consultations je vois plus clairement comment je pourrais être capable de changer."
+        },
+        {
+          "id": "wai_2",
+          "page": 27,
+          "label_key": "17_wai__q2",
+          "label": "Ce que je fais au cours de ce suivi me donne de nouvelles façons d’envisager mon problème."
+        },
+        {
+          "id": "wai_3",
+          "page": 27,
+          "label_key": "17_wai__q3",
+          "label": "Je crois que ______ m’apprécient."
+        },
+        {
+          "id": "wai_4",
+          "page": 27,
+          "label_key": "17_wai__q4",
+          "label": "_____ et moi collaborons pour établir les objectifs de ma prise en charge."
+        },
+        {
+          "id": "wai_5",
+          "page": 27,
+          "label_key": "17_wai__q5",
+          "label": "_____ et moi nous respectons l’un l’autre."
+        },
+        {
+          "id": "wai_6",
+          "page": 27,
+          "label_key": "17_wai__q6",
+          "label": "_____ et moi travaillons sur des objectifs convenus ensemble."
+        },
+        {
+          "id": "wai_7",
+          "page": 27,
+          "label_key": "17_wai__q7",
+          "label": "J’ai le sentiment que _____ m’estiment."
+        },
+        {
+          "id": "wai_8",
+          "page": 27,
+          "label_key": "17_wai__q8",
+          "label": "______ et moi sommes d’accord sur ce qui est important pour moi de travailler."
+        },
+        {
+          "id": "wai_9",
+          "page": 27,
+          "label_key": "17_wai__q9",
+          "label": "J’ai le sentiment que ____ prennent soin de moi même quand je fais des choses qu’ils/elles n’approuvent pas."
+        },
+        {
+          "id": "wai_10",
+          "page": 27,
+          "label_key": "17_wai__q10",
+          "label": "J’ai le sentiment que les choses que je fais pendant les consultations vont m'aider à accomplir les changements que je souhaite."
+        },
+        {
+          "id": "wai_11",
+          "page": 27,
+          "label_key": "17_wai__q11",
+          "label": "_____ et moi nous sommes mis d’accord sur le type de changement qui serait bon pour moi."
+        },
+        {
+          "id": "wai_12",
+          "page": 27,
+          "label_key": "17_wai__q12",
+          "label": "Je crois que la façon dont nous travaillons sur mon problème est appropriée."
+        }
+      ]
+    }
+  ]
+}

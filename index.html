@@ -1,0 +1,829 @@
+<!-- VERSION: v5.0 | DATE: 2026-12-09 22:36 -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+<meta name="version" content="v5.0 - 2026-12-09 22:36">
+<title>Évaluation TCCi – Post-groupe (v5.0)</title>
+<style>
+  :root {
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --primary: #006fc9;
+    --primary-light: #e6f2fc;
+    --text: #111827;
+    --muted: #4b5563;
+    --border: #cbd5e1;
+    --success: #059669;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 8px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.4;
+  }
+  .container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .top-sticky {
+    position: sticky;
+    top: 4px;
+    z-index: 20;
+    background: var(--card);
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  h1, h2 { color: var(--primary); margin: 0; font-size: 1.2rem; }
+  .version-badge {
+    font-size: 0.75rem;
+    font-family: monospace;
+    background: #e2e8f0;
+    color: #334155;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .prog-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    font-size: 0.78rem;
+  }
+  .prog-label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 3px;
+  }
+  .bar-bg {
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    background: var(--primary);
+    transition: width 0.2s ease;
+  }
+  .bar-fill.sub { background: #3b82f6; }
+  .nav-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .btn {
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    flex: 1;
+  }
+  .btn-prev { background: #e5e7eb; color: var(--text); flex: 0 0 auto; }
+  .btn-next { background: var(--primary); color: #fff; }
+  .btn-next:disabled { background: #9ca3af; cursor: not-allowed; }
+  .btn-success {
+    background: var(--success);
+    color: #fff;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+  }
+  .btn-outline {
+    background: #fff;
+    border: 1.5px solid var(--primary);
+    color: var(--primary);
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn-sm {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--text);
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .btn-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .btn-row-2 .btn-outline { margin-bottom: 0; font-size: 0.85rem; padding: 9px 6px; }
+  .card {
+    background: var(--card);
+    padding: 16px 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .q-header {
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .q-theme {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    color: var(--primary);
+    font-weight: 700;
+  }
+  .q-num {
+    font-size: 0.82rem;
+    color: var(--muted);
+    white-space: nowrap;
+    font-weight: 600;
+  }
+  .q-text {
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 8px 0 12px 0;
+  }
+  .item-block { border-bottom: 1px solid #eee; padding: 12px 0; }
+  .item-block:last-child { border-bottom: none; }
+
+  /* Choix exclusifs (pilules sans rond radio, avec valeur numérique conservée) */
+  .options-grid {
+    display: grid;
+    gap: 5px;
+    margin-top: 6px;
+  }
+  .options-grid.compact {
+    grid-template-columns: repeat(var(--cols, 5), minmax(0, 1fr));
+  }
+  .options-grid.stacked {
+    grid-template-columns: 1fr;
+  }
+  .opt-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #f8fafc;
+    border: 1.5px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 3px;
+    cursor: pointer;
+    font-size: 0.78rem;
+    line-height: 1.15;
+    transition: all 0.12s ease;
+    user-select: none;
+  }
+  .options-grid.stacked .opt-pill {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 8px 12px;
+    gap: 10px;
+    font-size: 0.92rem;
+  }
+  .opt-pill input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .opt-pill.selected {
+    background: var(--primary-light);
+    border-color: var(--primary);
+    color: #004c8c;
+    font-weight: 700;
+    box-shadow: inset 0 0 0 1px var(--primary);
+  }
+  .opt-val {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--primary);
+    margin-bottom: 2px;
+  }
+  .options-grid.stacked .opt-val {
+    margin-bottom: 0;
+    min-width: 22px;
+    text-align: center;
+    background: #e2e8f0;
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+  .options-grid.stacked .opt-pill.selected .opt-val {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  /* Cases à cocher (séances) */
+  .checkbox-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .checkbox-list label {
+    background: #f8fafc; border: 1.5px solid var(--border); border-radius: 6px;
+    padding: 8px 12px; cursor: pointer; font-size: 0.92rem; display: flex; align-items: center; gap: 10px;
+  }
+  .checkbox-list label.selected {
+    background: var(--primary-light); border-color: var(--primary); font-weight: 600;
+  }
+
+  /* Bipolaire, durée & champs */
+  .bipolar-row { display: grid; grid-template-columns: 1fr 2fr 1fr; align-items: center; gap: 12px; font-size: 0.9rem; }
+  .bipolar-val { text-align: center; font-weight: 700; color: var(--primary); font-size: 0.85rem; }
+  .matrix-row { padding: 10px 0; border-bottom: 1px dashed #e5e7eb; }
+  .matrix-row:last-child { border-bottom: none; }
+  .duration-group { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+  .duration-group input { width: 90px !important; }
+  input[type="text"], input[type="password"], input[type="date"], input[type="time"], input[type="number"], textarea {
+    width: 100%; padding: 8px 10px; border: 1.5px solid var(--border); border-radius: 8px; font-size: 0.95rem; margin-top: 4px;
+  }
+  .id-box {
+    background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px;
+  }
+  .id-box-row {
+    display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #e2e8f0; font-size: 0.95rem;
+  }
+  .id-box-row:last-child { border-bottom: none; }
+  .recap-section { margin-top: 12px; border-top: 1px solid #e5e7eb; padding-top: 8px; }
+  .recap-quest-title { font-size: 0.82rem; font-weight: 700; color: var(--primary); margin: 10px 0 4px 0; text-transform: uppercase; }
+  .recap-item {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+    padding: 6px 8px; border-radius: 6px; background: #f9fafb; border: 1px solid #e5e7eb;
+    margin-bottom: 4px; font-size: 0.85rem; cursor: pointer;
+  }
+  .recap-item:hover { background: #eff6ff; border-color: #93c5fd; }
+  .banner {
+    background: #fef3c7; color: #92400e; padding: 8px 12px; border-radius: 8px;
+    font-size: 0.85rem; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .banner button {
+    background: none; border: 1px solid #92400e; color: #92400e; border-radius: 5px; padding: 3px 8px; font-size: 0.8rem; cursor: pointer;
+  }
+  .error-box { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; padding: 10px 14px; border-radius: 6px; margin-top: 8px; font-size: 0.9rem; }
+  .scale-ref { font-size: 0.78rem; color: var(--muted); margin-top: 10px; font-style: italic; }
+  pre { background: #f3f4f6; padding: 8px; border-radius: 6px; font-size: 0.75rem; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+  .hidden { display: none !important; }
+  @media (max-width: 520px) {
+    .opt-pill { font-size: 0.7rem; padding: 5px 2px; }
+    .bipolar-row { grid-template-columns: 1fr; gap: 6px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .top-sticky, .no-print, .banner, details { display: none !important; }
+    .card { border: none; box-shadow: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div id="restore-banner" class="banner hidden">
+    <span>Saisie précédente restaurée depuis ce navigateur.</span>
+    <button type="button" onclick="resetAll()">Effacer</button>
+  </div>
+
+  <div id="security-gate" class="card hidden">
+    <h2>Accès sécurisé au questionnaire</h2>
+    <p>Veuillez saisir le code d'accès qui vous a été communiqué :</p>
+    <input type="password" id="pwd-input" placeholder="Code d'accès">
+    <p id="pwd-error" style="color:#dc2626;" class="hidden">Code incorrect.</p>
+    <br><br>
+    <button type="button" class="btn btn-next" id="pwd-submit">Valider</button>
+  </div>
+
+  <div id="app-main">
+    <div class="top-sticky" id="top-bar"></div>
+    <div id="status-strip" class="card" style="padding:10px 14px;">
+      <div id="load-status" style="font-size:0.85rem;color:var(--muted);">Chargement des 21 questionnaires...</div>
+      <div id="load-errors"></div>
+    </div>
+    <div id="stage-container"></div>
+  </div>
+</div>
+
+<script>
+const APP_VERSION = "v5.0 (2026-12-09 22:36)";
+const CONFIG = {
+  studyId: "TCCi_POST_2026_V5",
+  studyTitle: "Évaluation TCCi – Post-groupe",
+  defaultRecipient: "centrechronos@ghu-paris.fr"
+};
+const STORAGE_KEY = "draft_" + CONFIG.studyId;
+
+const SCALE_FILES = [
+  "dist_scales/00_admin.json", "dist_scales/01_isi.json", "dist_scales/02_psqi.json",
+  "dist_scales/03_ess.json", "dist_scales/04_had.json", "dist_scales/05_cesd.json",
+  "dist_scales/06_meq_horne_ostberg.json", "dist_scales/07_mctq.json", "dist_scales/08_chronotype_auto.json",
+  "dist_scales/09_nsi_nightmares.json", "dist_scales/10_gad7.json", "dist_scales/11_qids_sr16.json",
+  "dist_scales/12_has_hyperarousal.json", "dist_scales/13_mathys_v2.json", "dist_scales/14_ders.json",
+  "dist_scales/15_erq.json", "dist_scales/16_ztpi.json", "dist_scales/17_wai_sr.json",
+  "dist_scales/18_hsi_hypersomnia.json", "dist_scales/19_stai_ya.json", "dist_scales/20_stai_yb.json"
+];
+
+const SCALE_REFS = {
+  "12_has_hyperarousal": "Traduit de l’anglais et adapté de Regestein, Q., Pavlova, M., & Casares, F. (1996). Validation of the hyperarousal scale in primary insomnia subjects. Sleep Res, 25, 344.",
+  "14_ders": "Gratz & Roemer (2004) — Traduit par Janelle, Labelle, Bibaud, Mbékou, Renaud, Breton (2010)",
+  "15_erq": "Gross & John (2003) — Traduction de Christophe et al. (2009)",
+  "16_ztpi": "Zimbardo & Boyd (1999) — Traduction par T. Apostolidis & N. Fieulaine (2004)",
+  "17_wai_sr": "Horvath and Greenberg (1989) ; Hatcher and Gillaspy (2006) — Traduit par Bottemine (2017)",
+  "19_stai_ya": "C.D. Spielberger (1983) — Traduction française : M.B. Schweitzer et I. Paulhan (1990)",
+  "20_stai_yb": "C.D. Spielberger (1983) — Traduction française : M.B. Schweitzer et I. Paulhan (1990)"
+};
+
+// Lecture côté client uniquement via le fragment #... (jamais envoyé au serveur), puis nettoyage de la barre d'adresse
+function getHashParams() {
+  const hash = window.location.hash.replace(/^#/, "");
+  const params = new URLSearchParams(hash);
+  return {
+    pwd: (params.get("pwd") || "").trim(),
+    pub: (params.get("pub") || "").trim(),
+    to: (params.get("to") || CONFIG.defaultRecipient).trim(),
+    num: (params.get("num") || "").trim(),
+    nom: (params.get("nom") || "").trim(),
+    prenom: (params.get("prenom") || "").trim()
+  };
+}
+const urlParams = getHashParams();
+const isPrefilled = Boolean(urlParams.num && urlParams.nom && urlParams.prenom);
+
+if (window.location.hash) {
+  history.replaceState(null, "", window.location.pathname + window.location.search);
+}
+
+let loadedScales = [];
+let state = {
+  screen: "intro", // "intro" | "section" | "continuous" | "end"
+  editIdentity: !isPrefilled,
+  patient: {
+    numero: urlParams.num,
+    nom: urlParams.nom,
+    prenom: urlParams.prenom,
+    date: new Date().toISOString().slice(0, 10)
+  },
+  answers: {},
+  secIdx: 0
+};
+
+function esc(str) {
+  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+function resetAll() {
+  try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+  state = {
+    screen: "intro",
+    editIdentity: !isPrefilled,
+    patient: {
+      numero: urlParams.num,
+      nom: urlParams.nom,
+      prenom: urlParams.prenom,
+      date: new Date().toISOString().slice(0, 10)
+    },
+    answers: {},
+    secIdx: 0
+  };
+  document.getElementById("restore-banner").classList.add("hidden");
+  render();
+}
+
+function setAnswer(key, val) {
+  state.answers[key] = val;
+  saveState();
+}
+
+function toggleCheckboxAnswer(key, val) {
+  const arr = Array.isArray(state.answers[key]) ? [...state.answers[key]] : [];
+  const idx = arr.indexOf(val);
+  if (idx >= 0) arr.splice(idx, 1);
+  else arr.push(val);
+  state.answers[key] = arr;
+  saveState();
+}
+
+function renderRadioGroup(inputName, values, labels) {
+  const cleanLabels = values.map((v, i) => (labels[i] !== undefined && labels[i] !== "") ? String(labels[i]) : String(v));
+  const maxLen = Math.max(...cleanLabels.map(l => l.length));
+  const isCompact = (values.length <= 6 && maxLen <= 34) || (values.length === 7 && maxLen <= 12);
+  const gridClass = isCompact ? "options-grid compact" : "options-grid stacked";
+  const styleAttr = isCompact ? ` style="--cols:${values.length}"` : "";
+  const curVal = state.answers[inputName];
+
+  const pills = values.map((v, i) => {
+    let lbl = cleanLabels[i].trim();
+    lbl = lbl.replace(new RegExp(`^${v}\s*\((.+)\)$`), "$1");
+    lbl = lbl.replace(new RegExp(`^${v}\s*=\s*`), "");
+    const isSel = Number(curVal) === Number(v) && curVal !== undefined && curVal !== null;
+    const textSpan = (lbl === "" || lbl === String(v)) ? "" : `<span>${esc(lbl)}</span>`;
+    return `
+      <label class="opt-pill ${isSel ? "selected" : ""}" title="Valeur : ${v}">
+        <input type="radio" name="${esc(inputName)}" value="${v}" ${isSel ? "checked" : ""} onchange="setAnswer('${esc(inputName)}', ${v}); render();">
+        <span class="opt-val">${v}</span>
+        ${textSpan}
+      </label>`;
+  }).join("");
+
+  return `<div class="${gridClass}"${styleAttr}>${pills}</div>`;
+}
+
+function buildScaleCard(sc) {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `<h2 style="margin-bottom:6px;">${esc(sc.title || sc.scale_id)}</h2>` +
+                   (sc.instruction ? `<p style="font-size:0.9rem;color:#475569;margin:6px 0 10px 0;">${esc(sc.instruction)}</p>` : "");
+
+  (sc.items || []).forEach(it => {
+    const div = document.createElement("div");
+    div.className = "item-block";
+    const cur = state.answers[it.id];
+
+    if (it.type === "radio") {
+      div.innerHTML = `<div class="q-text">${esc(it.label || it.id)}</div>` +
+                      renderRadioGroup(it.id, it.values || [], it.scales || []);
+    } else if (it.type === "checkboxes") {
+      const checkedArr = Array.isArray(cur) ? cur : [];
+      const opts = (it.options || []).map(o => {
+        const isChk = checkedArr.includes(Number(o.v));
+        return `<label class="${isChk ? "selected" : ""}"><input type="checkbox" name="${esc(it.id)}" value="${o.v}" ${isChk ? "checked" : ""} onchange="toggleCheckboxAnswer('${esc(it.id)}', ${o.v}); render();"> <span>${esc(o.label || o.v)}</span></label>`;
+      }).join("");
+      div.innerHTML = `<div class="q-text">${esc(it.label || it.id)}</div><div class="checkbox-list">${opts}</div>`;
+    } else if (it.type === "matrix_radio") {
+      const cols = it.cols || [];
+      let rowsHtml = (it.rows || []).map(r => {
+        const vals = it.values || r.values || [];
+        const txtVal = state.answers[r.id + "_text"] || "";
+        const freeTxt = r.has_free_text
+          ? `<input type="text" value="${esc(txtVal)}" placeholder="Précisez..." oninput="setAnswer('${esc(r.id)}_text', this.value)">`
+          : "";
+        return `<div class="matrix-row"><div style="font-weight:600;">${esc(r.label || r.id)}</div>${freeTxt}${renderRadioGroup(r.id, vals, cols)}</div>`;
+      }).join("");
+      div.innerHTML = (it.label ? `<div class="q-text">${esc(it.label)}</div>` : "") + rowsHtml;
+    } else if (it.type === "bipolar") {
+      const val = (cur !== undefined && cur !== null) ? Number(cur) : 5;
+      div.innerHTML = `
+        <div class="bipolar-row">
+          <span>${esc(it.left || "")}</span>
+          <div>
+            <input type="range" min="0" max="10" step="1" value="${val}" oninput="this.nextElementSibling.textContent = this.value + ' / 10'; setAnswer('${esc(it.id)}', Number(this.value));">
+            <div class="bipolar-val">${val} / 10</div>
+          </div>
+          <span style="text-align:right;">${esc(it.right || "")}</span>
+        </div>`;
+    } else if (it.type === "duration_hm") {
+      const d = (cur && typeof cur === "object") ? cur : { heures: "", minutes: "" };
+      div.innerHTML = `
+        <div class="q-text">${esc(it.label || it.id)}</div>
+        <div class="duration-group">
+          <input type="number" min="0" max="24" placeholder="Heures" value="${d.heures ?? ""}" oninput="setAnswer('${esc(it.id)}', { ...(state.answers['${esc(it.id)}']||{}), heures: this.value === '' ? null : Number(this.value) })"> <span>h</span>
+          <input type="number" min="0" max="59" placeholder="Minutes" value="${d.minutes ?? ""}" oninput="setAnswer('${esc(it.id)}', { ...(state.answers['${esc(it.id)}']||{}), minutes: this.value === '' ? null : Number(this.value) })"> <span>min</span>
+        </div>`;
+    } else if (it.type === "textarea") {
+      div.innerHTML = `<label><div class="q-text">${esc(it.label || it.id)}</div><textarea rows="3" oninput="setAnswer('${esc(it.id)}', this.value)">${esc(cur || "")}</textarea></label>`;
+    } else {
+      const stepAttr = it.step ? ` step="${it.step}"` : "";
+      div.innerHTML = `<label><div class="q-text">${esc(it.label || it.id)}</div><input type="${esc(it.type || "text")}" value="${esc(cur || "")}"${stepAttr} oninput="setAnswer('${esc(it.id)}', this.value)"></label>`;
+    }
+    card.appendChild(div);
+  });
+
+  if (SCALE_REFS[sc.scale_id]) {
+    const refDiv = document.createElement("div");
+    refDiv.className = "scale-ref";
+    refDiv.textContent = SCALE_REFS[sc.scale_id];
+    card.appendChild(refDiv);
+  }
+  return card;
+}
+
+function renderTopBar() {
+  const total = loadedScales.length || 21;
+  const pctSec = Math.round(((state.secIdx + 1) / total) * 100);
+  const isLast = state.secIdx >= total - 1;
+
+  const modeBtnLabel = state.screen === "continuous" ? "Mode étapes (mobile)" : "Vue continue (21 blocs)";
+
+  document.getElementById("top-bar").innerHTML = `
+    <div class="header-row">
+      <h1>${esc(CONFIG.studyTitle)}</h1>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <button type="button" class="btn-sm" onclick="state.screen = (state.screen === 'continuous' ? 'section' : 'continuous'); render();">${modeBtnLabel}</button>
+        <span class="version-badge">${esc(APP_VERSION)}</span>
+      </div>
+    </div>
+    <div class="prog-grid">
+      <div>
+        <div class="prog-label"><span>Section ${state.secIdx + 1}/${total}</span><span>${pctSec}%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:${pctSec}%"></div></div>
+      </div>
+      <div>
+        <div class="prog-label"><span>Écran</span><span>${esc(state.screen)}</span></div>
+        <div class="bar-bg"><div class="bar-fill sub" style="width:${state.screen === "end" ? 100 : pctSec}%"></div></div>
+      </div>
+    </div>
+    <div class="nav-bar">
+      <button type="button" class="btn btn-prev" onclick="prevSection()">← Précédent</button>
+      <button type="button" class="btn btn-next" onclick="nextSection()">${isLast ? "Récapitulatif & Export ✓" : "Section suivante →"}</button>
+    </div>
+  `;
+}
+
+function renderIntro() {
+  document.getElementById("top-bar").innerHTML = `
+    <div class="header-row">
+      <h1>${esc(CONFIG.studyTitle)}</h1>
+      <span class="version-badge">${esc(APP_VERSION)}</span>
+    </div>
+    <div class="nav-bar">
+      <button type="button" class="btn btn-next" onclick="state.screen='section'; state.secIdx=0; saveState(); render();">
+        Commencer le questionnaire →
+      </button>
+    </div>
+  `;
+
+  const stage = document.getElementById("stage-container");
+  stage.innerHTML = "";
+  const card = document.createElement("div");
+  card.className = "card";
+
+  if (isPrefilled && !state.editIdentity) {
+    card.innerHTML = `
+      <div class="q-header"><div class="q-theme">Contexte local vérifié</div><div class="q-num">Pré-rempli</div></div>
+      <div class="id-box">
+        <div class="id-box-row"><span>N° Dossier :</span><strong>${esc(state.patient.numero)}</strong></div>
+        <div class="id-box-row"><span>Nom :</span><strong>${esc(state.patient.nom.toUpperCase())}</strong></div>
+        <div class="id-box-row"><span>Prénom :</span><strong>${esc(state.patient.prenom)}</strong></div>
+        <div class="id-box-row"><span>Date :</span><strong>${esc(state.patient.date)}</strong></div>
+      </div>
+      <button type="button" class="btn-outline" onclick="state.editIdentity=true; render();">Modifier l'identité</button>
+    `;
+  } else {
+    card.innerHTML = `
+      <div class="q-header"><div class="q-theme">Identification</div><div class="q-num">Étape 0</div></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;">
+        <div><label>N° Dossier<input type="text" value="${esc(state.patient.numero)}" oninput="state.patient.numero=this.value; saveState();"></label></div>
+        <div><label>Nom<input type="text" value="${esc(state.patient.nom)}" oninput="state.patient.nom=this.value; saveState();"></label></div>
+        <div><label>Prénom<input type="text" value="${esc(state.patient.prenom)}" oninput="state.patient.prenom=this.value; saveState();"></label></div>
+        <div><label>Date<input type="date" value="${esc(state.patient.date)}" oninput="state.patient.date=this.value; saveState();"></label></div>
+      </div>
+    `;
+  }
+  stage.appendChild(card);
+}
+
+function nextSection() {
+  if (state.secIdx < loadedScales.length - 1) {
+    state.secIdx++;
+    state.screen = "section";
+  } else {
+    state.screen = "end";
+  }
+  saveState();
+  render();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function prevSection() {
+  if (state.screen === "end") {
+    state.screen = "section";
+    state.secIdx = Math.max(0, loadedScales.length - 1);
+  } else if (state.secIdx > 0) {
+    state.secIdx--;
+    state.screen = "section";
+  } else {
+    state.screen = "intro";
+  }
+  saveState();
+  render();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function collectResponses() {
+  return {
+    version: APP_VERSION,
+    study: CONFIG.studyId,
+    date: new Date().toISOString(),
+    patient: {
+      numero: (state.patient.numero || "").trim(),
+      nom: (state.patient.nom || "").trim().toUpperCase(),
+      prenom: (state.patient.prenom || "").trim(),
+      date: state.patient.date || ""
+    },
+    answers: state.answers
+  };
+}
+
+async function formatPayload(payloadObj) {
+  const jsonStr = JSON.stringify(payloadObj);
+  if (urlParams.pub) {
+    const enc = new TextEncoder();
+    const derBytes = Uint8Array.from(atob(urlParams.pub.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+    const rsaKey = await crypto.subtle.importKey("spki", derBytes, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["encrypt"]);
+    const aesKey = await crypto.subtle.generateKey({ name: "AES-GCM", length: 256 }, true, ["encrypt"]);
+    const rawAes = await crypto.subtle.exportKey("raw", aesKey);
+    const encAesKey = await crypto.subtle.encrypt({ name: "RSA-OAEP" }, rsaKey, rawAes);
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const encData = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, aesKey, enc.encode(jsonStr));
+    const pack = {
+      k: btoa(String.fromCharCode(...new Uint8Array(encAesKey))),
+      iv: btoa(String.fromCharCode(...iv)),
+      d: btoa(String.fromCharCode(...new Uint8Array(encData)))
+    };
+    return { modeLabel: "chiffrées par clé publique", content: "PUB:" + btoa(JSON.stringify(pack)) };
+  }
+  if (urlParams.pwd) {
+    const enc = new TextEncoder();
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const keyMaterial = await crypto.subtle.importKey("raw", enc.encode(urlParams.pwd), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt, iterations: 100000, hash: "SHA-256" },
+      keyMaterial,
+      { name: "AES-GCM", length: 256 },
+      false,
+      ["encrypt"]
+    );
+    const encrypted = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, enc.encode(jsonStr));
+    const combined = new Uint8Array(salt.length + iv.length + encrypted.byteLength);
+    combined.set(salt, 0);
+    combined.set(iv, salt.length);
+    combined.set(new Uint8Array(encrypted), salt.length + iv.length);
+    return { modeLabel: "chiffrées par mot de passe", content: "SYM:" + btoa(String.fromCharCode(...combined)) };
+  }
+  return { modeLabel: "en clair (non chiffrées)", content: "CLR:" + jsonStr };
+}
+
+async function renderEndScreen() {
+  renderTopBar();
+  const stage = document.getElementById("stage-container");
+  const payloadObj = collectResponses();
+  const formatted = await formatPayload(payloadObj);
+  const formattedBlock = `---DEBUT-REPONSES---
+${formatted.content}
+---FIN-REPONSES---`;
+  const subject = encodeURIComponent(`Questionnaire ${CONFIG.studyId} - ${payloadObj.patient.nom} ${payloadObj.patient.prenom}`.trim());
+  const body = encodeURIComponent(`Bonjour,
+
+Voici mes réponses au questionnaire :
+
+${formattedBlock}`);
+  const mailtoUrl = `mailto:${urlParams.to}?subject=${subject}&body=${body}`;
+
+  let recapHtml = `<div class="recap-section"><div style="font-weight:700;font-size:0.9rem;margin-bottom:6px;">Sections (cliquez pour revenir modifier) :</div>`;
+  loadedScales.forEach((sc, idx) => {
+    recapHtml += `<div class="recap-item" onclick="state.secIdx=${idx}; state.screen='section'; render();">
+      <div><strong>${idx + 1}. ${esc(sc.title || sc.scale_id)}</strong></div>
+      <div style="color:var(--primary);font-weight:600;">Ouvrir →</div>
+    </div>`;
+  });
+  recapHtml += `</div>`;
+
+  stage.innerHTML = `
+    <div class="card">
+      <div class="q-header"><div class="q-theme">Exportation et synthèse</div><div class="q-num">${esc(APP_VERSION)}</div></div>
+      <p style="font-size:0.9rem;margin:4px 0 12px 0;">
+        <strong>Patient :</strong> ${esc(payloadObj.patient.prenom)} ${esc(payloadObj.patient.nom)} (${esc(payloadObj.patient.numero || "sans n°")})<br>
+        <span class="no-print"><strong>Destinataire :</strong> ${esc(urlParams.to)}<br>
+        <strong>Format :</strong> Données ${esc(formatted.modeLabel)}</span>
+      </p>
+      <div class="no-print">
+        <a href="${mailtoUrl}" style="text-decoration:none;" onclick="localStorage.removeItem('${STORAGE_KEY}')">
+          <button type="button" class="btn btn-success">1. Envoyer les réponses par Mail</button>
+        </a>
+        <button type="button" class="btn-outline" id="btn-copy">2. Copier (pour Webmail sur PC)</button>
+        <div class="btn-row-2">
+          <button type="button" class="btn-outline" id="btn-json">💾 Sauvegarder (.json)</button>
+          <button type="button" class="btn-outline" onclick="window.print()">🖨️ Imprimer / PDF</button>
+        </div>
+      </div>
+      ${recapHtml}
+      <details class="no-print" style="margin-top:10px;">
+        <summary style="cursor:pointer;font-size:0.82rem;color:var(--muted);">Voir le bloc généré</summary>
+        <pre>${esc(formattedBlock)}</pre>
+      </details>
+    </div>
+  `;
+
+  document.getElementById("btn-copy").onclick = () => {
+    navigator.clipboard.writeText(`Destinataire : ${urlParams.to}
+Objet : Questionnaire ${CONFIG.studyId}
+
+${formattedBlock}`);
+    document.getElementById("btn-copy").textContent = "✓ Copié dans le presse-papiers !";
+  };
+
+  document.getElementById("btn-json").onclick = () => {
+    const blob = new Blob([JSON.stringify(payloadObj, null, 2)], { type: "application/json;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Reponses_${CONFIG.studyId}_${payloadObj.patient.nom || "Patient"}_${payloadObj.patient.date || "date"}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+}
+
+function render() {
+  if (state.screen === "intro") {
+    renderIntro();
+    return;
+  }
+  if (state.screen === "end") {
+    renderEndScreen();
+    return;
+  }
+  renderTopBar();
+  const stage = document.getElementById("stage-container");
+  stage.innerHTML = "";
+  if (state.screen === "continuous") {
+    loadedScales.forEach(sc => stage.appendChild(buildScaleCard(sc)));
+  } else if (loadedScales[state.secIdx]) {
+    stage.appendChild(buildScaleCard(loadedScales[state.secIdx]));
+  }
+}
+
+async function loadAllScales() {
+  const statusEl = document.getElementById("load-status");
+  const errEl = document.getElementById("load-errors");
+  loadedScales = [];
+  const failed = [];
+
+  for (const path of SCALE_FILES) {
+    try {
+      const resp = await fetch(path + "?v=" + Date.now());
+      if (!resp.ok) {
+        failed.push(`${path} (HTTP ${resp.status})`);
+        continue;
+      }
+      loadedScales.push(await resp.json());
+    } catch (e) {
+      failed.push(`${path} (${e.message})`);
+    }
+  }
+  statusEl.textContent = `${loadedScales.length} / ${SCALE_FILES.length} sections chargées (${APP_VERSION}).`;
+  if (failed.length > 0) {
+    errEl.innerHTML = `<div class="error-box"><strong>Fichiers non chargés (${failed.length}) :</strong><br>${failed.map(esc).join("<br>")}</div>`;
+  }
+  render();
+}
+
+function initGate(onUnlocked) {
+  if (!urlParams.pwd) {
+    onUnlocked();
+    return;
+  }
+  document.getElementById("app-main").classList.add("hidden");
+  document.getElementById("security-gate").classList.remove("hidden");
+  document.getElementById("pwd-submit").addEventListener("click", () => {
+    if (document.getElementById("pwd-input").value.trim() === urlParams.pwd) {
+      document.getElementById("security-gate").classList.add("hidden");
+      document.getElementById("app-main").classList.remove("hidden");
+      onUnlocked();
+    } else {
+      document.getElementById("pwd-error").classList.remove("hidden");
+    }
+  });
+}
+
+// Restauration brouillon localStorage si présent
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) {
+    const parsed = JSON.parse(saved);
+    if (!urlParams.num || !parsed.patient || parsed.patient.numero === urlParams.num) {
+      state = { ...state, ...parsed, patient: { ...state.patient, ...(parsed.patient || {}) } };
+      document.getElementById("restore-banner").classList.remove("hidden");
+    }
+  }
+} catch (e) {}
+
+initGate(() => { loadAllScales(); });
+</script>
+</body>
+</html>

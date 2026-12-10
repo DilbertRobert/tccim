@@ -1,0 +1,213 @@
+{
+  "scale_id": "01_isi",
+  "source_pages": [
+    2
+  ],
+  "title_key": "01_isi__title",
+  "title": "Index de Sévérité de l'Insomnie (ISI)",
+  "instruction_key": "01_isi__instr",
+  "instruction": "Pour chacune des questions, veuillez encercler le chiffre correspondant à votre réponse.",
+  "scoring": {
+    "type": "sum",
+    "min": 0,
+    "max": 28
+  },
+  "items": [
+    {
+      "id": "isi_1a",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q1a",
+      "label": "1. Veuillez estimer la SÉVÉRITÉ actuelle (dernier mois) de vos difficultés de sommeil. — a. Difficultés à s'endormir :",
+      "scale_keys": [
+        "01_isi__opt0",
+        "01_isi__opt1",
+        "01_isi__opt2",
+        "01_isi__opt3",
+        "01_isi__opt4"
+      ],
+      "scales": [
+        "Aucune",
+        "Légère",
+        "Moyenne",
+        "Très",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "isi_1b",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q1b",
+      "label": "b. Difficultés à rester endormi(e) :",
+      "scale_keys": [
+        "01_isi__opt0",
+        "01_isi__opt1",
+        "01_isi__opt2",
+        "01_isi__opt3",
+        "01_isi__opt4"
+      ],
+      "scales": [
+        "Aucune",
+        "Légère",
+        "Moyenne",
+        "Très",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "isi_1c",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q1c",
+      "label": "c. Problèmes de réveils trop tôt le matin :",
+      "scale_keys": [
+        "01_isi__opt0",
+        "01_isi__opt1",
+        "01_isi__opt2",
+        "01_isi__opt3",
+        "01_isi__opt4"
+      ],
+      "scales": [
+        "Aucune",
+        "Légère",
+        "Moyenne",
+        "Très",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "isi_2",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q2",
+      "label": "2. Jusqu'à quel point êtes-vous SATISFAIT(E)/INSATISFAIT(E) de votre sommeil actuel?",
+      "scale_keys": [
+        "01_isi__q2_opt0",
+        "01_isi__q2_opt1",
+        "01_isi__q2_opt2",
+        "01_isi__q2_opt3",
+        "01_isi__q2_opt4"
+      ],
+      "scales": [
+        "Très Satisfait",
+        "Satisfait",
+        "Plutôt Neutre",
+        "Insatisfait",
+        "Très Insatisfait"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "isi_3",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q3",
+      "label": "3. Jusqu'à quel point considérez-vous que vos difficultés de sommeil PERTURBENT votre fonctionnement quotidien (p. ex., fatigue, concentration, mémoire, humeur)?",
+      "scale_keys": [
+        "01_isi__q3_opt0",
+        "01_isi__q3_opt1",
+        "01_isi__q3_opt2",
+        "01_isi__q3_opt3",
+        "01_isi__q3_opt4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Très",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "isi_4",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q4",
+      "label": "4. À quel point considérez-vous que vos difficultés de sommeil sont APPARENTES pour les autres en termes de détérioration de la qualité de votre vie?",
+      "scale_keys": [
+        "01_isi__q3_opt0",
+        "01_isi__q3_opt1",
+        "01_isi__q3_opt2",
+        "01_isi__q3_opt3",
+        "01_isi__q3_opt4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Très",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "isi_5",
+      "page": 2,
+      "type": "radio",
+      "label_key": "01_isi__q5",
+      "label": "5. Jusqu’à quel point êtes-vous INQUIET(ÈTE)/préoccupé(e) à propos de vos difficultés de sommeil?",
+      "scale_keys": [
+        "01_isi__q3_opt0",
+        "01_isi__q3_opt1",
+        "01_isi__q3_opt2",
+        "01_isi__q3_opt3",
+        "01_isi__q3_opt4"
+      ],
+      "scales": [
+        "Aucunement",
+        "Légèrement",
+        "Moyennement",
+        "Très",
+        "Extrêmement"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

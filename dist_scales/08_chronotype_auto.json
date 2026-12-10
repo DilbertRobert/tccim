@@ -1,0 +1,111 @@
+{
+  "scale_id": "08_chronotype_auto",
+  "source_pages": [
+    12
+  ],
+  "title_key": "08_chrono__title",
+  "title": "Auto-évaluation du chronotype",
+  "instruction_key": "08_chrono__instr",
+  "instruction": "Dans les questions suivantes, nous vous demandons d’estimer votre chronotype, ainsi que celui de votre famille. Pour exemple : Si vous dormez toujours plus longtemps les jours libres que les jours de travail, et si vous avez beaucoup de mal à vous lever le lundi matin (même si vous n’avez pas fêté la veille), vous êtes plutôt « du soir ». Si vous êtes tout de suite opérationnel(le) après le lever, mais vous préférez de vous coucher le soir au lieu d’aller sortir, vous êtes plutôt « du matin ». Merci de ne cocher qu’une seule réponse.",
+  "items": [
+    {
+      "id": "chrono_matrix",
+      "page": 12,
+      "type": "matrix_radio",
+      "col_keys": [
+        "08_chrono__c0",
+        "08_chrono__c1",
+        "08_chrono__c2",
+        "08_chrono__c3",
+        "08_chrono__c4",
+        "08_chrono__c5",
+        "08_chrono__c6"
+      ],
+      "cols": [
+        "Extrêmement “du matin”",
+        "Modérément « du matin »",
+        "Légèrement « du matin »",
+        "Intermédiaire / « normal »",
+        "Légèrement « du soir »",
+        "Modérément « du soir »",
+        "Extrêmement « du soir »"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rows": [
+        {
+          "id": "chrono_now",
+          "label_key": "08_chrono__r1",
+          "label": "Je suis…"
+        },
+        {
+          "id": "chrono_child",
+          "label_key": "08_chrono__r2",
+          "label": "Dans mon passé, j’étais… dans mon enfance…"
+        },
+        {
+          "id": "chrono_teen",
+          "label_key": "08_chrono__r3",
+          "label": "Dans mon passé, j’étais… dans mon adolescence (teenager)…"
+        },
+        {
+          "id": "chrono_20_30",
+          "label_key": "08_chrono__r4",
+          "label": "Dans mon passé, j’étais… entre 20-30 ans…"
+        },
+        {
+          "id": "chrono_30_40",
+          "label_key": "08_chrono__r5",
+          "label": "Dans mon passé, j’étais… entre 30-40 ans…"
+        },
+        {
+          "id": "chrono_40_50",
+          "label_key": "08_chrono__r6",
+          "label": "Dans mon passé, j’étais… entre 40-50 ans…"
+        },
+        {
+          "id": "chrono_mother",
+          "label_key": "08_chrono__r7",
+          "label": "Mes parents sont /étaient… ma mère …"
+        },
+        {
+          "id": "chrono_father",
+          "label_key": "08_chrono__r8",
+          "label": "Mes parents sont /étaient… mon père …"
+        },
+        {
+          "id": "chrono_sib1",
+          "label_key": "08_chrono__r9",
+          "label": "Mes frères et soeurs sont / étaient (Entourer frère ou soeur)… frère / soeur 1"
+        },
+        {
+          "id": "chrono_sib2",
+          "label_key": "08_chrono__r10",
+          "label": "Mes frères et soeurs sont / étaient (Entourer frère ou soeur)… frère / soeur 2"
+        },
+        {
+          "id": "chrono_sib3",
+          "label_key": "08_chrono__r11",
+          "label": "Mes frères et soeurs sont / étaient (Entourer frère ou soeur)… frère / soeur 3"
+        },
+        {
+          "id": "chrono_sib4",
+          "label_key": "08_chrono__r12",
+          "label": "Mes frères et soeurs sont / étaient (Entourer frère ou soeur)… frère / soeur 4"
+        },
+        {
+          "id": "chrono_partner",
+          "label_key": "08_chrono__r13",
+          "label": "Mon conjoint est / était …"
+        }
+      ]
+    }
+  ]
+}
